@@ -1,13 +1,10 @@
-# Overview
+## Overview
 
-[Home](https://github.com/YoYoGames/GameMaker-Bugs/wiki)
+**[Home](https://github.com/YoYoGames/GameMaker-Bugs/wiki)**
+**[Installation Requirements](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Install-Requirements)**
 
-# Installing
+## Required SDKs
 
-[Installation Requirements](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Install-Requirements)
+**[2024.13](https://github.com/YoYoGames/GameMaker-Bugs/wiki/2024.13)**
 
-# Required SDKs
-
-[2024.13](https://github.com/YoYoGames/GameMaker-Bugs/wiki/2024.13)
-
-# Setup Guides
+## Setup Guides
