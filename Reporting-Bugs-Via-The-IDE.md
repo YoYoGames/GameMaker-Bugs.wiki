@@ -22,7 +22,7 @@ Many of the fields are mandatory and must be filled-in before the Submit button 
 
 There is a 20-character minimum on the Tile and 30-character minimum on the Description, so please always think about helpful ways of reporting your issues, rather than using as few words as possible.
 
-ALL files sent via this form are always attached privately, so please strongly consider sending a small sample project if your bug is in-game or when building specific assets in your projects - if a sample is essential and you have not sent one, then it's likely the report will just be immediately commented with a message requesting a project and may be closed if one is not provided within a short amount of time (for why, see here).
+ALL files sent via this form are always attached privately, so please strongly consider sending a small sample project if your bug is in-game or when building specific assets in your projects - if a sample is essential and you have not sent one, then it's likely the report will just be immediately commented with a message requesting a project and may be closed if one is not provided within a short amount of time (for why, [see here](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Why-Send-Sample-Projects)).
 
 If you click Submit:
 
