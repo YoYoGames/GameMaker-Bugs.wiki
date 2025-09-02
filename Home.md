@@ -41,8 +41,8 @@ If you wish to unlock access to a console (and Microsoft/Nintendo/Sony can prove
 
 ## Bug-Reporting Information
 
-If you have questions about the bug-reporting system, start with the Overview page and it will explain the process, how to search for existing reports and why we ask you to provide all the helpful information we asked you for.
+If you have questions about the bug-reporting system, start with [the Overview page](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Bugs-Overview) and it will explain the process, how to search for existing reports, and why we ask you to provide all the helpful information we asked you for.
 
-If you searched and didn't find an existing report, and you still need to send us a bug report, see the guide for how to do this via the Help menu inside GameMaker. This comprehensive guide will answer any questions how to use the bug-reporter tool, what's in a bug package, and who can access these files.
+If you searched and didn't find an existing report, and you still need to send us a bug report, see [the instructions for how to do this via the Help menu inside GameMaker](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Reporting-Bugs-Via-The-IDE). This comprehensive guide will answer any questions how to use the bug-reporter tool, what's in a bug package, and who can access these files.
  
 <br>
