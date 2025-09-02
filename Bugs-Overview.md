@@ -213,4 +213,4 @@ If you're an Enterprise subscriber, then you will also have the second "Enterpri
 
 After going through the link process twice, you will also need to then open on your GitHub user profile and accept any pending invites to our GameMaker teams - if you do not, the IDE bug reporter will advise you that you're missing a step.
 
->br>
+<br>
