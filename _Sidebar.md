@@ -15,6 +15,8 @@
 
 * Coming Soon...
 
+<br>
+
 ## Reporting Bugs
 
 * **[Overview](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Bugs-Overview)**
