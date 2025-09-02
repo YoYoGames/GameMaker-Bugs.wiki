@@ -8,6 +8,7 @@ Which should all mean better releases and fewer bugs for you, our much-appreciat
 
 Thanks!
 
+<br>
 
 **Even if you're chatting directly to a staff member via any form of social media/GMC/Discord you _still_ need to send a _full_ bug report which contains all the information in the report (don't link to any external discussion) and attach your sample project to the issue!**
 
