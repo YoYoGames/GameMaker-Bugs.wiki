@@ -12,9 +12,12 @@ Thanks!
 **Even if you're chatting directly to a staff member via any form of social media/GMC/Discord you _still_ need to send a _full_ bug report which contains all the information in the report (don't link to any external discussion) and attach your sample project to the issue!**
 
 <br>
+<hr>
+<br>
 
 # Finding Existing Bug Reports
 
+<br>
 
 ## Where can I see the existing bugs?
 
@@ -37,6 +40,7 @@ The two headings in the green boxes in that image above are buttons and so you c
 * Open = yet to be fixed
 * Closed = a developer thinks they have fixed this now, but note that YOU may not have access to this fix yet, so do see the details in the report!
 
+<br>
 
 ## How can I check if my problem has already been reported?
 
@@ -48,6 +52,7 @@ For example, here we type in the words "Sprite Editor" and press the Enter key, 
 
 <img width="991" height="711" alt="image" src="https://github.com/user-attachments/assets/c8464c5f-3161-44e8-8c4f-aef4277978a3" />
 
+<br>
 
 ## What should I do if my problem has already been reported?
 
@@ -57,6 +62,7 @@ If you think their report is missing valuable information or lacks a sample proj
 
 _If you feel an existing issue is a duplicate of another issue (that may or may not have been resolved already), you can submit a comment under that duplicate issue starting with /duplicate and this will flag it for internal review by the GameMaker team. Thanks._
 
+<br>
 
 ## Can I add additional files onto an existing report?
 
@@ -67,8 +73,12 @@ _You are also able to just add a new comment on the existing report and then dra
 **Do not create a redundant/duplicate report just to send us files - there is no need.**
 
 <br>
+<hr>
+<br>
 
 # Recommended Troubleshooting Before You Report A Bug 
+
+<br>
 
 ## Update First!
 
@@ -76,17 +86,23 @@ Always make sure that you have updated and confirmed that the latest version of 
 
 **LTS users: this means you should install the current Monthly/Beta and check that first - your LTS legitimately may be well behind the other releases!**
 
+<br>
+
 ## Review your log files and external tools before sending any reports
 
 Always check your ui.log for GameMaker in case it tells you roughly what the error is and allows you to confirm whether the problem is not actually a bug (or get more information whether something _is_ a bug or not).
 
 You can find the command to open the log on the Help menu inside GameMaker.
 
+<br>
+
 ## Problems with internet access or with files not being allowed to be read/found?
 
 See our guide on how to fix permissions issues. Antivirus clients/firewalls/proxy servers/OS account permissions can all deliberately block GameMaker from starting up, downloading your runtimes, and make projects fail to build because files cannot be accessed. Similarly, if the error commands mention that OneDrive has caused a problem because you chose to install GameMaker inside your OneDrive folder, you can fix this yourself by uninstalling and reinstalling to a safe location.
 
 **You do not need to report any issues like this to us, as it's just your other software doing its job and we cannot override that.**
+
+<br>
 
 ## Builds are failing to start or error during compilation?
 
@@ -95,8 +111,12 @@ External tools must also match what your version of GameMaker actually requires
 **If your issue was fixed by changing your console SDKs, Android Studio, Xcode, Spine, etc., install to match what our guide says, then you do not need to send us a report that you had a machine-setup problem.**
 
 <br>
+<hr>
+<br>
 
 # More About Our Processes / Privacy
+
+<br>
 
 ## Why do you collect this info?
 
@@ -106,6 +126,7 @@ We also now publicly show the majority of issues and add comments about the prog
 
 This also allows users to help identify the causes for obscure issues or to join in discussions on how a problem might be fixed - resulting in a better outcome for everyone.
 
+<br>
 
 ## What will you actually do with my report?
 
@@ -127,3 +148,4 @@ Each person mentioned above would typically download a copy of your .zip package
 
 On the odd occasion in which we claim something is fixed and you find that it is not fixed in the Monthly release it is supposed to have gone into, you are also able to add a comment asking that we reopen the issue and giving us updated info at the same time. **Please do not comment before you know you have a GameMaker release in which we have actually said the bug is fixed!**
 
+<br>
