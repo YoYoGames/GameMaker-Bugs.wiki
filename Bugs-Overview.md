@@ -113,6 +113,20 @@ External tools must also match what your version of GameMaker actually requires
 <hr>
 <br>
 
+# Who can access my files?
+
+If you reported your bug via the IDE all files are always private. The download links which get added into your bug report are usable only by select members of development staff who actively work on GameMaker - no-one else is ever able to access your files.
+
+If you used the web form, then it's up to you how publicly you shared them.
+
+* If you used our _Upload a Bug/Ticket Sample_ tool and you just pasted the URL GameMaker gave you into your issue. then all of your files are private and safe - **this is the correct route!**
+* If you are hosting the file on some other service elsewhere (E.g., Dropbox/Google Drive/OneDrive) and have just put a link on the report, then the permissions are however you set them on the external site - make sure these permissions allow us to download the file!
+* **Simply dragging a file onto the GitHub website will make it entirely public**, so please only do this with screenshots and dedicated small sample projects you made to show the bug.
+
+<br>
+<hr>
+<br>
+
 # More About Our Processes / Privacy
 
 <br>
