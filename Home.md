@@ -4,11 +4,13 @@ This wiki will hold information about which tools/SDK versions each GameMaker re
 
 Each set of GameMaker release notes will link you here, so that you can confirm you're using the correct tools and values for that version of GameMaker before you get started.
 
+This wiki also contains comprehensive information on how and when to send us a bug report if you do find that something is wrong (and clarifies when we _don't_ need you to report something). 
+
 <br>
 
 ## Required SDKs
 
-See the specific page for your chosen IDE+Runtime release in the sidebar.
+See the specific page for your chosen IDE + Runtime release in the sidebar.
 
 Use the tools versions and notes documented there, along with the setup guides mentioned below, to ensure your GameMaker installation is working properly.
 
@@ -18,7 +20,7 @@ Use the tools versions and notes documented there, along with the setup guides m
 
 See the various setup guides in the sidebar for full instructions on how to actually set up the various third-party tools you chosen platform requires.
 
-Always ensure you're using the versions that we say in the required SDKs page for your GameMaker version!
+Always ensure you're using the versions that we say in the specific Required SDKs page for your GameMaker version!
 
 <br>
 
@@ -34,3 +36,13 @@ Please note you will only be able to open the following links if you have been a
 * [Sony PlayStation 5](https://github.com/GameMakerEnterprise/GMS2-Runner-PS5/wiki/Setting-up-for-Sony-PlayStation-5)
 
 If you wish to unlock access to a console (and Microsoft/Nintendo/Sony can prove you're a licensed developer on that console!), please follow our [Help Article that will explain the Application Process for Console Access](https://gamemaker.zendesk.com/hc/en-us/articles/115000414352).
+
+<br>
+
+## Bug-Reporting Information
+
+If you have questions about the bug-reporting system, start with the Overview page and it will explain the process, how to search for existing reports and why we ask you to provide all the helpful information we asked you for.
+
+If you searched and didn't find an existing report, and you still need to send us a bug report, see the guide for how to do this via the Help menu inside GameMaker. This comprehensive guide will answer any questions how to use the bug-reporter tool, what's in a bug package, and who can access these files.
+ 
+<br>
