@@ -193,13 +193,20 @@ On the odd occasion in which we claim something is fixed and you find that it is
 This allows the bug-reporter tool inside GameMaker to be able to link your report to your account, meaning you can very easily get notifications and monitor the progress of your public bugs and feature requests later on. (There is no ability to link anonymous reports to your account after they are sent.)
 
 If you do not do this, your reports from the IDE will be anonymous and sent by the bot, like so:
+
 <img width="497" height="112" alt="image" src="https://github.com/user-attachments/assets/a2ba49ea-1521-45e0-ab2d-3c61506131cc" />
 
 If you want your own account to be used instead, you link your account on [your GameMaker accounts panel](https://gamemaker.io/account) by clicking the "Authorise" button shown below and then signing-into your GitHub account:
 
 <img width="707" height="408" alt="image" src="https://github.com/user-attachments/assets/5d2a0ba7-63e4-474f-a04f-cb368e1aa7a0" />
 
-Once your accounts are linked, future reports you send will have your GitHub name and avatar on them, but also you will be able to find them easily on your GitHub menubar. This will then show you all of the reports you created, plus any where someone replied and mentioned you (you're unlikely to ever have any in the Assigned list), and you can toggle between the Open and Closed lists.
+Once your accounts are linked, future reports you send will have your GitHub name and avatar on them, but also you will be able to find them easily on your GitHub menubar:
+
+<img width="122" height="150" alt="image" src="https://github.com/user-attachments/assets/5f728e96-9126-4e32-8bc6-1dcb6d033f31" /> **->** 
+<img width="201" height="196" alt="image" src="https://github.com/user-attachments/assets/be027482-520d-44dd-b4fb-298d6e53695c" /> **->** 
+<img width="249" height="313" alt="image" src="https://github.com/user-attachments/assets/f6ab32aa-b8bc-4cbf-a677-899a97b402e9" />
+
+This will then show you all of the reports you created, whether those have had recent updates, plus any reports where mentioned you, and you can toggle between the Open and Closed lists via the search filter in the main panel. (You're unlikely to ever have any in the Assigned list.)
 
 **Note that if for some reason you change the visibility of your GitHub account at any time, you may need to repeat this linking in order to ensure future bug reports still get associated to your account. GitHub will also periodically revoke the link and require you to re-link.**
 
