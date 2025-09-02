@@ -1,5 +1,3 @@
-# Why Did You Ask Me To Send A Sample Project?
-
 We do get a lot of bug reports, so stopping to create a project for the non-obvious ones reduces our time to actually fix other bugs also. If you always send us a project that you _already know_ causes the problem you're reporting, then we can test it in our source builds right away and see if the issue has already been fixed or to immediately repeat your issue.
 
 We ask for a small sample, rather than your full game, as we only need the bits required to recreate the problem and a small sample is much quicker to learn than "all of your code". **Just like you, we very rarely want you to have to send us your full, real game projects, as it's usually more than we need or want.**
@@ -13,7 +11,7 @@ Now, while we _could_ follow the steps to attempt to always recreate these repor
 
 ...and only _then_ can we start work on fixing anything.
 
-It should be noted that our QA team do actually frequently do all of the above in a large number of cases where the repro steps are straightforward - however, guesswork and complex issues in bug reports do not mix.
+It should be noted that our QA team **do** actually frequently do all of the above in a large number of cases where the repro steps are straightforward, and so we try to get away without asking you for a sample whenever we can - however, guesswork and complex issues in bug reports do not mix...
 
 And, no offense, but if your problem is a coding mistake or some other problem with the project content itself, rather than a bug for us to fix, then we're probably unlikely to accidentally recreate your problem anyway, and so we might get into a situation where you keep telling us your bug still exists each GameMaker release, when it was never a bug in the first place.
 
