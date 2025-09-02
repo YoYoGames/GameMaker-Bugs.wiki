@@ -12,7 +12,6 @@ Thanks!
 
 <br>
 <hr>
-<br>
 
 # Finding Existing Bug Reports
 
@@ -73,7 +72,6 @@ _You are also able to just add a new comment on the existing report and then dra
 
 <br>
 <hr>
-<br>
 
 # Recommended Troubleshooting Before You Report A Bug 
 
@@ -111,44 +109,6 @@ External tools must also match what your version of GameMaker actually requires
 
 <br>
 <hr>
-<br>
-
-# Why Do You Ask Me To Send A Sample Project?
-
-We do get a lot of bug reports, so stopping to create a project for the non-obvious ones reduces our time to actually fix other bugs also.
-
-If you always send us a project that you know causes the problem you're reporting, then we can test it in our source builds right away and see if the issue has already been fixed (and so that's why we're not getting the problem ourselves right now) or to immediately repeat your issue. We ask for a small sample, rather than your full game, as we only need the bits required to recreate the problem and a small sample is much quicker to learn than "all of your code" - just like you, we very rarely want you to have to send us your full, real game projects.
-
-While, yes, we _could_ follow the steps to attempt to always recreate these reports from scratch, we would then need to:
-
-* install the exact IDE/runtime versions you used (plus any extensions or marketplace assets, etc.)
-* create a project and see if we can make it trigger the issue that was reported - which might of course involve guesswork and therefore may not actually be the problem reported
-* confirm the problem still exists in the current versions of GameMaker - and in many cases the issue is fixed already for another bug report, so this is very often an unproductive task
-* go back-and-forth with you on the issue if we have any questions to do with how you originally did the above steps
-
-...and only _then_ can we start work on fixing anything.
-
-It should be noted that our QA team do actually frequently do all of the above in a large number of cases where the repro steps are straightforward - however, guesswork and complex issues in bug reports do not mix.
-
-And, no offense, but if your problem is a coding mistake or some other problem with the project content itself, rather than a bug for us to fix, then we're probably unlikely to accidentally recreate your problem anyway, and so we might get into a situation where you keep telling us your bug still exists each GameMaker release, when it was never a bug in the first place.
-
-So you can hopefully now see it's much faster, safer, and far more reliable for everyone if you just send us the project that you already know shows the problem.
-
-<br>
-
-## Who can access my files?
-
-If you reported your bug via the IDE all files are always private. The download links which get added into your bug report are usable only by select members of development staff who actively work on GameMaker - no-one else is ever able to access your files.
-
-If you used the web form, then it's up to you how publicly you shared them.
-
-* If you used our _Upload a Bug/Ticket Sample_ tool and you just pasted the URL GameMaker gave you into your issue. then all of your files are private and safe - **this is the correct route!**
-* If you are hosting the file on some other service elsewhere (E.g., Dropbox/Google Drive/OneDrive) and have just put a link on the report, then the permissions are however you set them on the external site - make sure these permissions allow us to download the file!
-* **Simply dragging a file onto the GitHub website will make it entirely public**, so please only do this with screenshots and dedicated small sample projects you made to show the bug.
-
-<br>
-<hr>
-<br>
 
 # More About Our Processes / Privacy
 
@@ -183,41 +143,5 @@ And finally someone in our QA team will verify the changes made to GameMaker and
 Each person mentioned above would typically download a copy of your .zip package for the time period in which they actively work on the problem, but then delete it immediately afterwards.
 
 On the odd occasion in which we claim something is fixed and you find that it is not fixed in the Monthly release it is supposed to have gone into, you are also able to add a comment asking that we reopen the issue and giving us updated info at the same time. **Please do not comment before you know you have a GameMaker release in which we have actually said the bug is fixed!**
-
-<br>
-<hr>
-<br>
-
-# Why should I link my GameMaker account to a GitHub account?
-
-This allows the bug-reporter tool inside GameMaker to be able to link your report to your account, meaning you can very easily get notifications and monitor the progress of your public bugs and feature requests later on. (There is no ability to link anonymous reports to your account after they are sent.)
-
-If you do not do this, your reports from the IDE will be anonymous and sent by the bot, like so:
-
-<img width="497" height="112" alt="image" src="https://github.com/user-attachments/assets/a2ba49ea-1521-45e0-ab2d-3c61506131cc" />
-
-If you want your own account to be used instead, you link your account on [your GameMaker accounts panel](https://gamemaker.io/account) by clicking the "Authorise" button shown below and then signing-into your GitHub account:
-
-<img width="707" height="408" alt="image" src="https://github.com/user-attachments/assets/5d2a0ba7-63e4-474f-a04f-cb368e1aa7a0" />
-
-Once your accounts are linked, future reports you send will have your GitHub name and avatar on them, but also you will be able to find them easily on your GitHub menubar:
-
-<img width="122" height="150" alt="image" src="https://github.com/user-attachments/assets/5f728e96-9126-4e32-8bc6-1dcb6d033f31" /> **->** 
-<img width="201" height="196" alt="image" src="https://github.com/user-attachments/assets/be027482-520d-44dd-b4fb-298d6e53695c" /> **->** 
-<img width="249" height="313" alt="image" src="https://github.com/user-attachments/assets/f6ab32aa-b8bc-4cbf-a677-899a97b402e9" />
-
-This will then show you all of the reports you created, whether those have had recent updates, plus any reports where mentioned you, and you can toggle between the Open and Closed lists via the search filter in the main panel. (You're unlikely to ever have any in the Assigned list.)
-
-**Note that if for some reason you change the visibility of your GitHub account at any time, you may need to repeat this linking in order to ensure future bug reports still get associated to your account. GitHub will also periodically revoke the link and require you to re-link.**
-
-Similarly, temporary licensing issues inside GameMaker can mean that your reports are suddenly sent anonymously (especially in versions before 2024.13). Simply signing-out and then in again inside GameMaker will **usually** fix this, but if it doesn't then it's worth also checking the authorisation is still working.
-
-<br>
-
-### Enterprise Subscribers
-
-If you're an Enterprise subscriber, then you will also have the second "Enterprise" button shown above. You need to click **both** buttons and follow through the process twice before you will be able to report console bugs or issues to your private repo.
-
-After going through the link process twice, you will also need to then open on your GitHub user profile and accept any pending invites to our GameMaker teams - if you do not, the IDE bug reporter will advise you that you're missing a step.
 
 <br>
