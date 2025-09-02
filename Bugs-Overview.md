@@ -199,8 +199,6 @@ If you want your own account to be used instead, you link your account on [your 
 
 <img width="707" height="408" alt="image" src="https://github.com/user-attachments/assets/5d2a0ba7-63e4-474f-a04f-cb368e1aa7a0" />
 
-If you're an Enterprise subscriber, then you will have the second "Enterprise" button also shown above. You will also need to click this one if you want to report console bugs or issues to your private repo.
-
 Once your accounts are linked, future reports you send will have your GitHub name and avatar on them, but also you will be able to find them easily on your GitHub menubar. This will then show you all of the reports you created, plus any where someone replied and mentioned you (you're unlikely to ever have any in the Assigned list), and you can toggle between the Open and Closed lists.
 
 **Note that if for some reason you change the visibility of your GitHub account at any time, you may need to repeat this linking in order to ensure future bug reports still get associated to your account. GitHub will also periodically revoke the link and require you to re-link.**
@@ -208,3 +206,11 @@ Once your accounts are linked, future reports you send will have your GitHub nam
 Similarly, temporary licensing issues inside GameMaker can mean that your reports are suddenly sent anonymously (especially in versions before 2024.13). Simply signing-out and then in again inside GameMaker will **usually** fix this, but if it doesn't then it's worth also checking the authorisation is still working.
 
 <br>
+
+### Enterprise Subscribers
+
+If you're an Enterprise subscriber, then you will also have the second "Enterprise" button shown above. You need to click **both** buttons and follow through the process twice before you will be able to report console bugs or issues to your private repo.
+
+After going through the link process twice, you will also need to then open on your GitHub user profile and accept any pending invites to our GameMaker teams - if you do not, the IDE bug reporter will advise you that you're missing a step.
+
+>br>
