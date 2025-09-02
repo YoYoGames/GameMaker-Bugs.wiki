@@ -1,5 +1,3 @@
-# How To Report Your Bugs Via The IDE
-
 The Help menu inside GameMaker contains a tool you can use to quickly and easily send us bug reports for a variety of different categories:
 
 <img width="305" height="194" alt="image" src="https://github.com/user-attachments/assets/9c35c15f-e24f-4f16-bfeb-9fb126e06778" />
@@ -26,12 +24,12 @@ There is a 20-character minimum on the Tile and 30-character minimum on the Desc
 
 ALL files sent via this form are always attached privately, so please strongly consider sending a small sample project if your bug is in-game or when building specific assets in your projects - if a sample is essential and you have not sent one, then it's likely the report will just be immediately commented with a message requesting a project and may be closed if one is not provided within a short amount of time (for why, see here).
 
-If you click Submit...
+If you click Submit:
 
 * The bug-reporter will gather the info we require, zip it up, and then send it to us. This process typically takes less than a minute or two (depending on your internet connection speed and the size of the sample project you chose to send).
 * After a short delay, you should then see a little confirmation dialog saying that we received your bug report successfully. The clickable link on that dialog will take you to your new report.
 
-If you click Cancel...
+If you click Cancel:
 
 * The dialog is closed. That's all.
 
@@ -89,32 +87,21 @@ We would also strongly recommend you attach the source file(s) you were importin
 
 A zip file, containing the following files:
 
-ui.log	GameMaker's own log file
-licence.plist	Your current licensing file
-um.json	Your current user manager file
-local_settings.json  (potentially)	
-
-Your current user Preferences file so we can (e.g.) determine if the problem is caused by  custom values for DPI, invalid SDK settings, theme values, or problems with the audio hardware you're using for sound output.
-
-Note that if you have not edited your Preferences, this file will not exist.
-
-
-bugreport.json	The text you typed and checkbox values you selected on the bug-reporter form
-Any additional files you attached to the bug-reporting form	e.g., screenshots, sprites, sound files that you chose to send us
-meta.json	
-Your CPU model name
-Your GPU model name
-Your GameMaker account username
-which GameMaker modules you own
-Which version numbers of GameMaker you found the problem in
-A quick/explicit clarification whether it was Beta/Monthly/LTS you were using at the time (even though we could tell this from the version numbers anyway)
-
-output.txt  (potentially)	If you had an Output Window log at the time you filed the bug, then the whole of this will be added also so we can (e.g.) determine the reason why a build failed or see what logging a game did before it gave an error
-Project .yyz file  (optionally)	If you said yes to including your current project as a sample, then it will be added as a compressed GameMaker .yyz archive file
-ProjectLayout folder  (optionally)	If you said yes to including your current project as a sample, then the layout files for this project will be sent also in case the issue relates to displaying the project inside the IDE or your debugger settings
-ProjectTool log  (potentially)	If you had a ProjectTool log at the time you filed the bug, then the whole of this will be added also so we can (e.g.) determine the reason why a project or package failed to load or convert between project versions
-GmlServer log  (potentially)	If you have Code Editor 2 enabled and you have previously loaded at least one project, then this file will have been created. The whole file will be included so that we can see if the LanguageServer application was blocked by permissions on your machine, or whether it contains any errors which explain why CE2 is not colouring your code properly or isn't showing syntax errors, etc.
-.dmp crash log file  (potentially)	If this is a "Crash/Unstable" report which GameMaker asked you to send us because it said your IDE crashed during the previous run, then there will be a file containing GameMaker's memory at the time of the crash so we can analyse this.
+| File/Folder | What It Contains |
+| ------------------------------- | -------------------- |
+| ui.log | GameMaker's own log file |
+| licence.plist | Your current licensing file |
+| um.json | Your current user manager file |
+| local_settings.json (potentially) | Your current user Preferences file so we can (e.g.) determine if the problem is caused by  custom values for DPI, invalid SDK settings, theme values, or problems with the audio hardware you're using for sound output. Note that if you have not edited your Preferences, this file will not exist. |
+| bugreport.json | The text you typed and the checkbox values you selected on the bug-reporter form |
+| Any additional files you attached to the bug-reporting form | Any screenshots, sprites, sound files, etc., that you chose to send us |
+| meta.json | CPU and GPU model name; GameMaker account username and which GameMaker modules you own; which version numbers of GameMaker you found the problem in, plus a quick/explicit clarification whether it was Beta/Monthly/LTS you were using at the time (even though we could tell this from the version numbers) |
+| output.txt (potentially) | If you had an Output Window log at the time you filed the bug, then the whole of this will be added also so we can (e.g.) determine the reason why a build failed or see what logging a game did before it gave an error |
+| Project .yyz file (optionally) | If you said yes to including your current project as a sample, then it will be added as a compressed GameMaker .yyz archive file |
+| ProjectLayout folder (optionally) | If you said yes to including your current project as a sample, then the layout files for this project will be sent also in case the issue relates to displaying the project inside the IDE or your debugger settings |
+| ProjectTool log (potentially)	| If you had a ProjectTool log at the time you filed the bug, then the whole of this will be added also so we can (e.g.) determine the reason why a project or package failed to load or convert between project versions |
+| GmlServer log (potentially) | If you have Code Editor 2 enabled and you have previously loaded at least one project, then this file will have been created. The whole file will be included so that we can see if the LanguageServer application was blocked by permissions on your machine, or whether it contains any errors which explain why CE2 is not colouring your code properly or isn't showing syntax errors, etc. |
+| .dmp crash log file (potentially) | If this is an IDE Crash report which GameMaker asked you to send to us, then there will be a file containing GameMaker's memory at the time of the crash so we can analyse this |
 
 If you would like to open this .zip file and confirm exactly what is going to be be sent on your machine for a given report, simply create your report as normal, but disconnect your internet momentarily before you click the Submit button. You will then see the dialog saying we will try to send the report when you're back online. Look in your Output Window and it will tell you the path where the .zip file was created. Find that path in Explorer/Finder/etc. and you can then view the contents of the archive using your chosen zip manager tool.
 
