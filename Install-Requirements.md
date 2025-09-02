@@ -3,6 +3,7 @@
 * Windows 8 or newer is required (Windows 7 and Vista support ended with 2024.11)
 * Windows Server variants are not officially supported, but may work if you configure them correctly
 * GameMaker itself and exported games can be run on x64 and ARM machines
+* GameMaker requires NTFS-formatted drives for all save/load locations
 * **Windows devices cannot build games for any Apple platforms (you will need a separate Mac for that) or Ubuntu (you will need a separate Ubuntu machine for that)**
 
 <br>
