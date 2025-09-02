@@ -1,8 +1,6 @@
-There is a dedicated bug-reporting system on the Help menu inside GameMaker
+You are able to report bugs for GameMaker, the manual, official templates/tutorials, prefabs and extensions, plus crashes. Reports can be sent via the IDE or here on this website and then are shown publicly (we recommend using the IDE in most cases, as it guarantees any attached files are private). 
 
-This allows you to tell us what was happening at the time of the bug, then automatically collects all your log files and will also attach a copy of your currently-open project if you allow it. More on how to use the tool can be further down this page.
-
-Public bug reports are shown to all users, reducing duplicates and allowing us to advise if there are workarounds for urgent issues. This more open communication enables us to much more quickly fix issues and also get quicker confirmation on what a problem is and when we have fixed it.
+Existing bug reports are shown to all users, reducing duplicate reports and allowing us to quickly advise everyone if there are workarounds for urgent issues. This more open communication enables us to much more quickly fix issues and also get quicker confirmation on what a problem is and when we have fixed it.
 
 Which should all mean better releases and fewer bugs for you, our much-appreciated users.
 
