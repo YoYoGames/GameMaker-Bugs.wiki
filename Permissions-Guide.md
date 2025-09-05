@@ -223,23 +223,23 @@ The default Preference is configured to use TCP 6509, but if you want to change 
 
 You'll know if this is your issue, because your Output Window will have something like the following text and the debugger won't connect:
 
-Start debug server
-Creating Debugger server port:6509
-Error: Can't listen to socket
-cannot listen on selected port
-Creating Debugger server port:6510
-Error: Can't listen to socket
-cannot listen on selected port
-Creating Debugger server port:6511
-Error: Can't listen to socket
-cannot listen on selected port
-Creating Debugger server port:6512
-Error: Can't listen to socket
-cannot listen on selected port
-Creating Debugger server port:6513
-Error: Can't listen to socket
-cannot listen on selected port
-[DbgServer]Failed
+`Start debug server`
+`Creating Debugger server port:6509`
+`Error: Can't listen to socket`
+`cannot listen on selected port`
+`Creating Debugger server port:6510`
+`Error: Can't listen to socket`
+`cannot listen on selected port`
+`Creating Debugger server port:6511`
+`Error: Can't listen to socket`
+`cannot listen on selected port`
+`Creating Debugger server port:6512`
+`Error: Can't listen to socket`
+`cannot listen on selected port`
+`Creating Debugger server port:6513`
+`Error: Can't listen to socket`
+`cannot listen on selected port`
+`[DbgServer]Failed`
 
 <br>
 <hr>
@@ -311,6 +311,8 @@ GameMaker can monitor your project's save area on disk for external changes (suc
 
 This dialog looks like this (your paths will be different, so we have just pixelated ours):
 
+<img width="752" height="684" alt="image" src="https://github.com/user-attachments/assets/bcb4c564-9835-4eb0-9613-3f5b37bd2c8b" />
+
 If you see this dialog after editing your files outside GameMaker, then all is correct. You now have the option to Reload (pull in your external changes) or Save the version GameMaker has in memory (discard the change you made externally).
 
 However, if you have not followed the recommendations and steps higher up in this guide yet, then you may see that dialog when you're not expecting to, because the timestamps on your files may be beyond the range the file watcher is set to tolerate before it thinks the file has been edited externally.
@@ -319,6 +321,7 @@ If you have that problem, we would recommend you follow all of the above section
 
 Do this by typing **larger** values in the Preferences field shown below:
 
+<img width="804" height="220" alt="image" src="https://github.com/user-attachments/assets/62dfcb39-7687-4f03-90c7-cb9a4d780c47" />
 
 If you find that doing this still isn't resolving the issue, or you don't want the ability to edit your files outside GameMaker anyway, then you can turn the file watcher off by simply unticking the checkbox and restarting GameMaker.
 
