@@ -3,6 +3,8 @@
 * **[Home](https://github.com/YoYoGames/GameMaker-Bugs/wiki)**
 * **[Installation Requirements](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Install-Requirements)**
 * **[Permissions Guide](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Permissions-Guide)**
+* **[Playing GameMaker Games](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Playing-Games-Made-With-GameMaker)**
+
 
 ## Required SDKs
 
@@ -10,7 +12,8 @@
 
 ## Setup Guides
 
-* Coming Soon...
+* **[Android (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Android-GMS2)**
+* More Coming Soon...
 
 ## Reporting Bugs
 
