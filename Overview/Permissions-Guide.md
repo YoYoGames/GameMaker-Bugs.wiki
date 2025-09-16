@@ -11,8 +11,9 @@ This is a long article, but one we recommend new users follow from top-to-bottom
 _As we do not have access to your machine, we are unable to determine issues with protection software beyond what is written in this guide. We will not offer any additional guidance on operating system user permissions, proxy server settings/VPNs/firewalls, or anti-virus. For Educational users, this includes situations such as "why one machine or student in a classroom doesn't work when the others do", or "why a teacher can do something and a student cannot" - for these, please ask the person who usually configures the machine instead._
 
 <br>
+<hr>
 
-### Before You Begin...
+## Before You Begin...
 
 Confirm your system clock, date and timezone are actually correct, as all file saving/loading relies on accurate timestamps. Your OS clock being wrong can mean that GameMaker will incorrectly think files are/are not modified.
 
