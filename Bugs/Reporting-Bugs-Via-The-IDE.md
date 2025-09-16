@@ -1,55 +1,62 @@
 The Help menu inside GameMaker contains a tool you can use to quickly and easily send us bug reports for a variety of different categories:
 
-<img width="305" height="194" alt="image" src="https://github.com/user-attachments/assets/9c35c15f-e24f-4f16-bfeb-9fb126e06778" />
+<img width="280" height="185" alt="image" src="https://github.com/user-attachments/assets/9c35c15f-e24f-4f16-bfeb-9fb126e06778" />
 
-Do NOT use this tool to report any sign-in problems, missing platforms, or purchasing enquiries, anything relating to our helpdesk documentation, or anything on our various websites. For all of these, contact our Customer Service team via the the "Contact Us" option on the Help menu inside GameMaker.
-
-Also, the QA and Customer Service teams will not respond to emails, tickets, social messages, etc., asking for personalised progress reports on issues - if you need to see the progress of an issue, please see the issue in your browser, as that's why we made this public GitHub system.
+Plus, using the `Upload a Bug/Ticket Sample` tool you can privately upload files you can then attach to existing bug reports.
 
 <br>
+
+> [!IMPORTANT]
+> Do NOT use the bug-reporter to report any sign-in problems, missing platforms, or purchasing enquiries, anything relating to our helpdesk documentation, or anything on our various websites. For all of these, contact our Customer Service team via the the "Contact Us" option shown in the image above.
+>
+> Also, staff will not respond to emails, tickets, social media DMs, etc., asking for personalised progress reports on issues - if you need to check the progress of an issue, please open it in your browser.
+
+<br>
+<hr>
 
 ## How do I use the "Report A GameMaker Bug" tool?
 
-Clicking the Help menu command will open a new dialog:
+Clicking the `Help` menu command will open a new dialog:
 
-<img width="713" height="1147" alt="image" src="https://github.com/user-attachments/assets/37dd1abd-320c-48ae-89fd-6abc67e92f13" />
+<img width="428" height="688" alt="image" src="https://github.com/user-attachments/assets/37dd1abd-320c-48ae-89fd-6abc67e92f13" />
 
-At the top are links (in yellow) to our various websites. The "How to submit a Bug Report" link brings you to this page.
+At the top are links (in yellow) to our various websites - they're very useful!
 
 Fill in each field with all pertinent information you can provide. Missing information means there will often be a delay fixing the issue while we request what's missing.
 
-Many of the fields are mandatory and must be filled-in before the Submit button will be activated.
+A number of fields must be filled-in before the `Submit` button will become active. Also, there is a 20-character minimum on the tile and 30-character minimum on the description in order to encourage users to add some information into their reports, so please always think about _helpful_ ways of describing your issues.
 
-There is a 20-character minimum on the Tile and 30-character minimum on the Description, so please always think about helpful ways of reporting your issues, rather than using as few words as possible.
+> [!CAUTION]
+> Please do not swear or use any other forms of undesirable language and do not give any personal contact information in your report, as your bug report will be public-facing. (Abusive language may cause your report to be simply closed/deleted.)
 
-ALL files sent via this form are always attached privately, so please strongly consider sending a small sample project if your bug is in-game or when building specific assets in your projects - if a sample is essential and you have not sent one, then it's likely the report will just be immediately commented with a message requesting a project and may be closed if one is not provided within a short amount of time (for why, [see here](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Why-Send-Sample-Projects)).
+ALL files sent via this form are always attached privately, so always strongly consider sending a small sample project, please. For why, see [Why-Send-Sample-Projects](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Why-Send-Sample-Projects).
 
-If you click Submit:
+If you click `Submit`:
 
-* The bug-reporter will gather the info we require, zip it up, and then send it to us. This process typically takes less than a minute or two (depending on your internet connection speed and the size of the sample project you chose to send).
-* After a short delay, you should then see a little confirmation dialog saying that we received your bug report successfully. The clickable link on that dialog will take you to your new report.
+* GameMaker gathers the info we require, zips it up, and sends it to us. This process typically takes less than a minute (depends on your internet connection speed and the size of any files you chose to attach).
+* After a short delay, you will see a confirmation that we received your bug report successfully.
+* The clickable link on that dialog will open your web browser and show your new report, and of course you can then bookmark the page if you wish.
 
-If you click Cancel:
-
-* The dialog is closed. That's all.
+If you click `Cancel` the dialog is closed. That's all.
 
 <br>
 
-### Enterprise Users Can Set Issue Visibility (Private vs Public Issues)
+### Enterprise Users Can Choose Private Or Public
 
-Be aware that if you're an Enterprise subscriber then you will also see the "Issue Visibility" dropdown shown on the screenshot slightly higher up this page. (If you're not, you won't...)
+Be aware that if you're an Enterprise subscriber then you will also see the `Issue Visibility` dropdown shown on the screenshot slightly higher up this page. (If you're not, you won't...)
 
-Enterprise users have the Issue Visibility dropdown so they can choose whether the issue should go into a public repo, which includes any of the restricted console ones, or into a private repo that is accessible only by you and GameMaker staff.
+Enterprise users have this dropdown so they can choose whether the issue should go into a public repo (which includes any of the restricted console ones you have access to) or into a private repo that is accessible only by you and GameMaker staff.
 
-If the issue is a general IDE/in-game bug and not specifically to do with NDAs/sensitive stuff inside your project, please always leave the visibility as public, as then your issue can go in the release notes, etc., as normal. (Again, all of your attached files will be private anyway.)
+If the issue is a general IDE/in-game bug and not specifically to do with NDAs/sensitive stuff inside your project, always leave the visibility as public, as then your issue can go in the release notes, etc., as normal. (Again, all of your attached files will be private anyway.)
 
 When submitting as "Private" for the first time your private repo mentioned above will be created automatically.
 
-**If you try to send a private issue and get an error about needing to authenticate your account, this is not a bug. See [the Enterprise Users section of how to link your GM and GitHub accounts](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Bugs-Overview#enterprise-subscribers)**
+> [!TIP]
+> If you try to send a private issue and get an error about needing to authenticate your account, this is not a bug. See [the Enterprise Users section of how to link your GM and GitHub accounts](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Bugs-Overview#enterprise-subscribers)
 
 <br>
 
-## Do I need to be online all the time because of this new bugs system?
+### Do I need to be online all the time because of this new bugs system?
 
 No. Obviously, GameMaker will need to be online in order to successfully send us your bug report (or to upload a sample project) and your machine as a whole will need to be online in order to open a bug issue link in your browser, but that's it.
 
@@ -57,33 +64,31 @@ If you try submitting a bug report when you are offline, GameMaker will realise 
 
 <br>
 <hr>
-<br>
 
-# How To Report GameMaker Auto-Detected Crashes
+## How To Report GameMaker Auto-Detected Crashes
 
 <br> 
 
-## Why does GameMaker say it detected a crash?
+### Why does GameMaker say it detected a crash?
 
 There must have been some problem during your _previous_ run of GameMaker (not the one that's asking you to send the report now) and so GameMaker wrote out an error and saved all of its memory at that time into a "dump file". GameMaker now wants you to send that memory file to us for analysis, so that we can prevent this crash from happening again in future GameMaker releases.
 
 <br> 
 
-## What information should I provide about what happened at the time of the crash?
+### What information should I provide about what happened at the time of the crash?
 
-Please, please do try to recall what you were doing at the time of the crash and supply a sensible, informative title for your report, rather than "Crashed" or "IDK?!" (actual examples of bug titles).
+Please, please do try to recall what you were doing at the time of the crash and supply sensible, _useful_ information in your report, rather than simply  saying "Crashed" or "IDK?!" (actual examples of bug titles).
 
-It also should go without saying, but unfortunately we have to do so: although we recognise that a crash likely was frustrating, yes, **please do keep your language professional and civil in all crash reports**. Remember that the bug service is public and there are a wide variety of user types/ages who may be reading your report.
+Beyond that, use the information given above as to how to fill in the form. You will not be able to change the Category.
 
-Beyond that, follow the information given in the section below as to how to report your issue and try to give as much information about what you were doing at the time GameMaker crashed during the last session - actual steps are ideal, but obviously we understand if there was a time delay and so you no longer recall the details. _Please don't guess whenever you don't actually remember, as you might send us looking in the wrong places._
+Reproduction steps are ideal if you know them, but obviously we understand if there was a time delay and so you no longer recall the details. _Please don't guess whenever you don't actually remember, as you might send us looking in the wrong places._
 
 We would also strongly recommend you attach the source file(s) you were importing/editing at the time of the crash, plus a .zip of the project, as we may need your original files in order to recreate the issue.
 
 <br>
 <hr>
-<br>
 
-# What actually gets sent in a bug report?
+## What actually gets sent in a bug report?
 
 A zip file, containing the following files:
 
@@ -109,6 +114,6 @@ It will look a lot like this:
 
 <img width="655" height="351" alt="image" src="https://github.com/user-attachments/assets/a5586bdf-784e-4205-8ec5-7389e5e22e4c" />
 
-Assuming you're happy, turn your internet back on and wait a few minutes so GameMaker detects you're back online, then click the Submit button on the bug-reporting form again and the zip should be sent to us as per normal.
+Assuming you're happy, turn your internet back on and wait a few minutes so GameMaker detects you're back online, then click the `Submit` button on the bug-reporting form again and the zip should be sent to us as per normal.
 
 <br>
