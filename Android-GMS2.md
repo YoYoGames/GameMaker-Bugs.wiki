@@ -1,9 +1,9 @@
 After installing GameMaker you can build projects for Android (which also supports Amazon Fire devices _and_ your games can be released on various manufacturer-specific stores, not just Google Play Store and Amazon).
 
-If you open Target Manager by clicking the "target" button in the top right of the main window, you will see there are two output options:
+If you open `Target Manager` by clicking the "target" button in the top right of the main window, you will see there are two output options:
 
-* VM - slower in-game performance, but quick to build each time and supports debugger builds
-* YYC - faster in-game performance, especially with logic-heavy games, but much slower to build each time and does not allow debugger builds
+* `VM` - slower in-game performance, but quick to build each time and supports debugger builds
+* `YYC` - faster in-game performance, especially with logic-heavy games, but much slower to build each time and does not allow debugger builds
 
 Regardless of the output that you select, you will need to add some extra build tools to your development computer before you can continue. In this article we give the required steps to set everything up.
 
@@ -34,7 +34,7 @@ Android Studio "Koala Feature Drop 2024.1.2 (Patch 1)" (if required, you can use
 
 Requires [Gradle Plugin version 8.5](https://developer.android.com/build/releases/past-releases/agp-8-5-0-release-notes?_gl=1*1nb8a9c*_up*MQ..*_ga*MTMwMDgxMTI4MS4xNzU3NDI2NDcy*_ga_6HH9YJMN9M*czE3NTc0MjY0NzIkbzEkZzAkdDE3NTc0MjY0NzIkajYwJGwwJGgxNzczNzIxNTQ.) specifically.
 
-Android's build tools should install this automatically for you when you do a build inside GameMaker, but should you need to download it manually you can do so using the link above.
+Android's build tools should install this automatically for you the first time you do a build inside this version of GameMaker, but should you need to download it manually you can do so using the link above.
 
 <br>
 
@@ -77,13 +77,13 @@ Finally, once your chosen components are downloaded and installed, Android Studi
 
 When Android Studio appears it may have an update notification already waiting. Ignore any update prompts, as we will install the packages we need as we go through this guide.
 
-Click the "SDK Manager" option on the front screen to begin installing your tools:
+Click the `SDK Manager` option on the front screen to begin installing your tools:
 
 <img width="280" height="163" alt="image" src="https://github.com/user-attachments/assets/2d058f86-c762-4ab2-93f0-2252403739b9" />
 
 This will open a new window where you can select and install the SDK platforms that you require.
 
-Before you go any further, tick both of the checkboxes for "Hide Obsolete Packages" and "Show Package Details" - as you do not need to download everything for an API to make it work with GameMaker and similarly later on in this guide we will want to pick specific tools versions, which may not be the newest versions listed.
+Before you go any further, tick both of the checkboxes for `Hide Obsolete Packages` and `Show Package Details` - as you do not need to download everything for an API to make it work with GameMaker and similarly later on in this guide we will want to pick specific tools versions, which may not be the newest versions listed.
 
 <br>
 
@@ -93,9 +93,9 @@ Before you go any further, tick both of the checkboxes for "Hide Obsolete Packag
 
 Be aware that Android Studio's installer will have already selected the latest available non-Beta "Android SDK Build Tools" (which is fine, but ensure you also/instead have the one we said in the table above) and the latest available version of Android SDK Platform Tools (which is fine and you can't modify anyway).
 
-With that done, click the Apply button at the bottom of SDK Manager, confirm the changes, and then wait for the download process to finish.
+With that done, click the `Apply` button at the bottom of `SDK Manager`, confirm the changes, and then wait for the download process to finish.
 
-You are now ready to go and set up GameMaker for Android development. You can close SDK Manager and indeed Android Studio, as these do not need to be running whilst you work in GameMaker.
+You are now ready to go and set up GameMaker for Android development. You can close `SDK Manager` and indeed Android Studio, as these do not need to be running whilst you work in GameMaker.
 
 <br>
 
@@ -132,10 +132,10 @@ When creating a new keystore file, you are required to give the following detail
 
 | Preference | What You Set It To |
 | ---------- | ------------------ |
-| File Name | Populated by GameMaker to show you where the keystore is location (you don't fill this in unless you're importing an existing keystore file) |
+| File Name | The default shows you where to find the file once it has been made (you need to change this if importing your existing keystore file) |
 | Password | The password you want to use for the keystore file itself, which must be at least six characters long |
 | Alias | This is the name of the "user" for this keystore and can differ from the Name field above |
-| Alias Password | This needs to be the same password as the one above, as this is what Google's tools require |
+| Alias Password | Needs to be the _same_ password as the one above, as this is what Google's tools require |
 | Common Name | This would normally be your own full name or some other identifier for _you_ |
 | Organisational Unit | The department within the company that you are in (Optional) |
 | Organisation | The name of your company (Optional) |
@@ -144,16 +144,14 @@ When creating a new keystore file, you are required to give the following detail
 
 Note that all names must have only letters, numbers and spaces - no other "special" characters!
 
-Once this information is filled in and you are happy with it, press the button marked "Generate Keystore" for GameMaker to create the necessary keystore file. This may take a moment and then you should see the key hash fields are filled in automatically.
-
-You can now Apply/OK and you're done.
+Once this information is filled in and you are happy with it, press the button marked `Generate Keystore` for GameMaker to create the necessary file. This may take a moment and then you should see the key hash fields are filled-in automatically. You can now Apply/OK and you're done.
 
 
 ### Importing an Existing Keystore
 
 If you have an existing Keystore file, then simply point GameMaker to the file and fill in the details in the required list above exactly as they were when you first generated it.
 
-Do not click the "Generate Keystore" button, as that would overwrite your file! Instead, click the "Show Key Hash" button to your user/password details work, then click Apply/OK.
+Do not click the `Generate Keystore` button, as that would overwrite your file! Instead, click the `Show Key Hash` button to confirm your user/password details work, then click Apply/OK to close Preferences.
 
 > [!TIP]
 > The specification for a keystore file does allow you to have multiple users ("aliases") in a single keystore file. GameMaker doesn't provide for creating keystores in this fashion, but if you import a keystore which already has multiple aliases in it, then you just supply the master password and the details for the one alias you wish to use.
@@ -163,75 +161,58 @@ Do not click the "Generate Keystore" button, as that would overwrite your file! 
 
 ## Set Up Your Android Devices
 
-Inside the Target Manager window you can see that there is a section marked Devices with a small pencil button. Clicking this pencil button will open up Device Manager on the Android page, where you can add one or more devices to deploy to when building your projects.
+Inside `Target Manager` there is a column marked `Devices` and this has a small pencil button at the top. Clicking this button opens `Device Manager` on its Android page, where you can add your device(s) to deploy to when building your projects.
 
-For GameMaker to detect your device it must first have been plugged into the the PC or Mac using a USB cable, and must have [Developer Mode and USB Debugging](https://help.gamemaker.io/hc/en-us/articles/115001534128) enabled. On Mac you will also need to have installed the [Android File Transfer App](https://www.android.com/filetransfer/).
+For GameMaker to detect your device it must be plugged into the computer using a USB cable and must have [Developer Mode and USB Debugging](https://help.gamemaker.io/hc/en-us/articles/115001534128) enabled. On Mac you will also need to have installed the [Android File Transfer App](https://www.android.com/filetransfer/).
 
-NOTE: Once Developer Mode and USB Debugging are enabled, make sure to enable the "Install via USB" option as well, found under Developer Options.
+> [!IMPORTANT]
+> Once "Developer Mode" and "USB Debugging" are enabled on your device, enable the "Install via USB" option as well while you're on the correct screen
 
-Once the device is connected, clicking Detect Device should automatically detect it and add it to the list of connected devices:
+Once the device is connected and unlocked for developer use, clicking the `Detect Device` button should automatically detect it and add it to the list of connected devices.
 
-If you have issues with GameMaker finding the device or have any other connection issues, please see the article on [Android Troubleshooting](https://help.gamemaker.io/hc/en-us/articles/115001534128).
+With that done you can then click the `Test Connection` button, and if the Android device is visible and correctly connected via USB then it should say "Connection Successful!"
 
-With that done you can then click the Test Connection button, and if the Android device is visible and correctly connected via USB then it should say "Connection Successful!":
+<br>
+
+> [!TIP]
+> If you have any trouble with GameMaker finding your device(s), please see the Helpdesk article on [Android Troubleshooting](https://help.gamemaker.io/hc/en-us/articles/115001534128).
 
 <br>
 <hr>
 
 ## Set Up Your Game Options
 
-Unlike some other target platforms, before you can test your game you need to set some things in  Game Options > Android, namely the initial Build Settings:
+Before you can test your Android games you need to set some things in `Game Options > Android`, so open that now.
 
-GameMaker gives you the option to selectively target specific versions of Android, mainly due to the fragmented nature of the Android OS on devices and the fact that certain extensions require different SDK or build tools. For a "vanilla" project (i.e., one that has no extensions or extra requirements) you would simply pick the newest API Level you have installed in the dropdown at the top of this section and that would be all you need to do here.
+Here, GameMaker gives you a dropdown to selectively target a specific version of Android. For a project that has no extensions or extra requirements you would simply pick the newest API Level you have installed. (Note that this dropdown will show all APIs you have installed, so do pick carefully if you have installed more versions than just the one we said in the Required Tools Version table.)
 
-(Note that this dropdown will show all APIs up to and including the latest one you installed further up this guide, but of course you may only have one or two of these installed if you have followed this guide as directed, so do pick carefully.)
+_Should you need to customise any of the other fields, always refer to what you have actually installed in Android Studio and get the version numbers from there; however, we will now briefly explain a few of these fields and their default values._
 
-Should you need to customise any of the other fields, always refer to what you have actually installed in Android Studio and get the version numbers from there.
+| Game Option | What You Set It To |
+| ---------- | ------------------ |
+| Build Tools | If you chose API 30 or above in the top dropdown you will see this value is left blank because Google have changed this so you specify the Compile SDK value and the Android SDK works out the correct build tools you need. If you're compiling with API 30+, then any version you type here will be ignored by Google's tools, and if you are targeting an Android API below 30 then a suitable build tools value will be set for you by GameMaker. |
+| Compile SDK | This is the version of the API that the project is compiled against. This means you can use Android API features included in that version of the API - e.g., if you try and use API 28 features in your game but only set Compile SDK to 26, then you will get a compilation error. <br><br> Note that if you set a recent version you _can_ usually still run the app on an older API device. |
+| Target SDK | This actually has nothing to do with how your app is compiled or which API(s) you can utilise - instead, it indicates that you have tested your app on (up to and including) the version you specify. This is simply to give the Android OS an idea of how it should handle your app in terms of OS features. For all practical purposes, most apps are going to want to set Target SDK to the latest released version of the API (as used by the Compile SDK setting). This will ensure your app works as well as possible on the most recent Android devices. |
+| Minimum SDK | The minimum API level that will run your project. The default value GameMaker sets will generally be fine, but if you add extensions, then they may require a higher minimum API level and so you would need to raise the value here. <br><br> (Your build would fail with a suitable error message telling you that a certain number is required.) |
 
-The Build Tools value: if you chose API 30 or above you will see this is left blank because Google have changed this so you specify the Compile SDK value and the Android SDK works out the correct build tools you need. If you're compiling with API 30+, then any version you type here will be ignored by Google's tools. If you are targeting an Android API below 30 then a suitable build tools value will be set for you.
-The Compile SDK version is the version of the API that the project is compiled against. This means you can use Android API features included in that version of the API - e.g., if you try and use API 28 features in your game but only set Compile SDK to 26, then you will get a compilation error. Note that if you set a recent version you can usually still run the app on an older API device.
-The Target SDK, however, has nothing to do with how your app is compiled or what APIs you can utilize. The Target SDK indicates that you have tested your app on (up to and including) the version you specify. This is simply to give the Android OS an idea of how it should handle your app in terms of OS features. For all practical purposes, most apps are going to want to set Target SDK to the latest released version of the API (as used by the Compile SDK setting). This will ensure your app works as well as possible on the most recent Android devices.
-The Minimum SDK version is the minimum API level that will run your project. The default value GameMaker sets will generally be fine, but if you add extensions then they may require a higher minimum API level and so you would need to raise the value here.
+You don't need to give any further information here while you are just testing your projects, so you can close `Game Options` now.
 
-You don't need to give any further information here if you are just testing your projects, and so you can close the Game Options and continue.
+<br>
 
+## Testing On An Android Device
 
+Once the above sections are completed and you have a project ready for testing, you can open `Target Manager` and select the Target, Output and Device options that you want to use. You can then click the `Run` button on the menubar to compile the project and push it to your test device.
 
-Testing On An Android Device
+If all goes well, you should soon see your game project running on your target device!
 
-Once the above sections are completed and you have a project ready for testing, you can open Target Manager and select the Target, Output and Device options that you want to use:
+> [!TIP]
+> If any build ever fails, please read ALL of the Output Window log to determine why the build failed - do not only look at the two lines at the end, as you're missing the important information which will help you fix the issue right away!
 
-You can then click the "Play" button in the GameMaker IDE to compile the project and push it to your test device.
+<br>
+<hr>
 
-Note that the first time you try to test an Android game, Google's compile tools may need to connect to the internet to download additional files and tools, which in turn may prompt a firewall alert - if this happens you should allow the connection, otherwise the build will fail. This is normal and if you have followed the guide above correctly should only happen the first time you build using those SDK values.
+## Creating Your Store Packages
 
-Be aware that Gradle (the Google tool in question) will occasionally check for its own updates whenever you do an Android build if you are online at the time.
-
-If all has gone well, you should soon see your game project running on your target device!
-
-
-
-Amazon Fire Support
-
-If you wish to target Amazon Fire devices or use any of the Amazon services in your Android games, you need to download an additional set of tools. However, since these are for Amazon and not Google, you need to do it from the SDK Update Sites tab. Here you need to click the (+) at the bottom and then enter the following in the window that opens:
-
-https://s3.amazonaws.com/android-sdk-manager/redist/addon.xml
-
-Name the entry something like "Amazon Fire" then click "Okay" and then in Android Studio click Apply. The SDK Update Sites tab should now look like this:
-
-If you go back to the SDK Tools tab, you will now have new entries for Amazon Fire, and you should select these then click Apply to install the components:
-
-
-
-
-
-
-
-
-
-
-Creating Your Store Packages
-
-Once you have finished testing and are happy with the project, then you'll want to look at creating a final executable package and publishing it to a store. This process is explained in the following article:
+Once you have finished testing and are happy with the project, then you'll want to look at creating a final executable package and publishing it to a store. This process is explained in the following Helpdesk article:
 
 [Compiling Your Android App](https://help.gamemaker.io/hc/en-us/articles/115001624867-Compiling-Your-Android-App)
