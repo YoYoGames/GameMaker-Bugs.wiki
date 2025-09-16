@@ -1,4 +1,4 @@
-After installing GameMaker you can build projects for Android (which also supports Amazon Fire devices and your games can be released on various manufacturer-specific stores, not just Google Play Store).
+After installing GameMaker you can build projects for Android (which also supports Amazon Fire devices _and_ your games can be released on various manufacturer-specific stores, not just Google Play Store and Amazon).
 
 If you open Target Manager by clicking the "target" button in the top right of the main window, you will see there are two output options:
 
@@ -30,6 +30,13 @@ Android Studio "Koala Feature Drop 2024.1.2 (Patch 1)" (if required, you can use
 
 <br>
 
+**Gradle Plugin:**
+
+Requires [Gradle Plugin version 8.5](https://developer.android.com/build/releases/past-releases/agp-8-5-0-release-notes?_gl=1*1nb8a9c*_up*MQ..*_ga*MTMwMDgxMTI4MS4xNzU3NDI2NDcy*_ga_6HH9YJMN9M*czE3NTc0MjY0NzIkbzEkZzAkdDE3NTc0MjY0NzIkajYwJGwwJGgxNzczNzIxNTQ.) specifically.
+
+Android's build tools should install this automatically for you when you do a build inside GameMaker, but should you need to download it manually you can do so using the link above.
+
+<br>
 
 **Java JDK:**
 
@@ -40,9 +47,9 @@ You do not need to install Oracle's JDK separately, as Android Studio installs O
 
 ## Installing Android Studio
 
-Emulator support using AVD is entirely optional and requires quite a bit of disk space, so if you know you won't use emulators, then we recommended you deselect this. (We also don't offer any support for issues found only when using emulators, as support is only offered when running on physical devices.)
+Emulator support using AVD is entirely optional and requires quite a bit of disk space, so if you know you won't use emulators, then we recommended you deselect this and save the space. **Be aware we only offer support for issues found when running on physical devices.**
 
-Choose where you want it to install (the default is fine) and whether to create shortcuts or not is up to you (GameMaker does not require you to use Android Studio, so you don't need to create shortcuts if you don't want them).
+Choose where you want it to install and whether to create shortcuts or not (GameMaker never requires you to use Android Studio for anything other than occasionally managing your SDK installation).
 
 Allow the installer to finish, and then Android Studio will start at the end of the installer.
 
@@ -96,7 +103,7 @@ You are now ready to go and set up GameMaker for Android development. You can cl
 
 Note that (apart from the NDK installation) if you did not install everything you require in SDK Manager, whenever you next attempt an Android build inside GameMaker, Android's own tools will try to "repair your install" by downloading the missing bits during the build process - this is fine, allow this!
 
-The values you have chosen inside Game Options will affect which packages are downloaded.
+_The values you have chosen inside Game Options will affect which packages are downloaded._
 
 Similarly, be aware by default Gradle will assume/require an internet connection and will perform an update check and download any required components you do not have installed at the start of each GameMaker project build. We would recommend you leave this enabled, but if required you can disable this within Android Studio: https://developer.android.com/studio/intro/studio-config#offline
 
