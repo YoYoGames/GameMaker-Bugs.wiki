@@ -200,6 +200,7 @@ _Should you need to customise any of the other fields, always refer to what you 
 You don't need to give any further information here while you are just testing your projects, so you can close `Game Options` now.
 
 <br>
+<hr>
 
 ## Testing Your Projects
 
