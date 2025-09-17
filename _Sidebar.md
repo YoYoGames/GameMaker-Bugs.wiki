@@ -15,6 +15,7 @@
 ## Setup Guides
 
 * **[Android (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Android-GMS2)**
+* **[macOS (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/MacOS-GMS2)**
 * **[Windows (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Windows-GMS2)**
 * More Coming Soon...
 
