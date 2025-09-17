@@ -121,21 +121,21 @@ When you now return to GameMaker, you need to set your values in `Preferences > 
 | ---------- | ------------------ |
 | Android SDK Location | Type in or select wherever you installed your SDK within Android Studio. Assuming you did use the values we recommended earlier as your SDK installation path, this would mean something like: <br><br> * Windows: C:\AndroidSDK\ <br> * macOS: /Users/[your macOS username]/AndroidSDK/ <br><br> If you chose a different install location earlier and now want to change this so yours matches our recommendations, or you just need a reminder, you can do this back on the SDK Manager screen in Android Studio. |
 | Android NDK Location | Android Studio always installs your NDK into a subfolder of the SDK install location, so use the file-picker button to find this folder now. Assuming you did use the values we recommended, this would mean something like: <br><br> * Windows: C:\AndroidSDK\ndk\[version number]\ <br> * macOS: /Users/[your macOS username]/AndroidSDK/ndk/[version number]/ |
-| Java JDK Location | Android Studio comes with its own version of OpenJDK, which is the only version of JDK Google's build tools actually supports, so use the file-picker button to find this folder now. Again, the default paths Android Studio's installer recommendeds will see your JDK installed to: <br><br> * Windows: C:\Program Files\Android\Android Studio\jbr <br> * macOS: /Applications/Android Studio.app/Contents/jbr/jdk/Contents/Home |
+| Java JDK Location | Android Studio comes with its own version of OpenJDK, which is the only version of JDK Google's build tools actually supports, so use the file-picker button to find this folder now. Again, the default paths Android Studio's installer recommendeds will see your JDK installed to: <br><br> * Windows: C:\Program Files\Android\Android Studio\jbr <br> * macOS: /Applications/Android Studio.app/Contents/jbr/jdk/Contents/Home |
 
 <br>
 
 ### Generate a Keystore File
 
-Now you can scroll down and create your Keystore file. This is a file that will be used to codesign all your Android apps, so please fill in all the details correctly and then back this file up along with a screenshot or other record of your username and passwords! We recommend you create a single keystore file for your organisation and use this same file for all your projects, rather than generating separate keystores for each project.
+Now you can scroll down and create your Keystore file. This is a file that will be used to codesign all your Android apps, so please fill in all the details correctly and then back this file up along with a screenshot or other record of your username and passwords! We recommend you create a single keystore file for your organisation and use this same file for all your projects, rather than generating separate keystores for each project.
 
 When creating a new keystore file, you are required to give the following details:
 
 | Preference | What You Set It To |
 | ---------- | ------------------ |
 | File Name | The default shows you where to find the file once it has been made (you need to change this if importing your existing keystore file) |
-| Password | The password you want to use for the keystore file itself, which must be at least six characters long |
-| Alias | This is the name of the "user" for this keystore and can differ from the Name field above |
+| Password | The password you want to use for the keystore file itself, which must be at least six characters long |
+| Alias | This is the name of the "user" for this keystore and can differ from the Name field above |
 | Alias Password | Needs to be the _same_ password as the one above, as this is what Google's tools require |
 | Common Name | This would normally be your own full name or some other identifier for _you_ |
 | Organisational Unit | The department within the company that you are in (Optional) |
@@ -143,7 +143,7 @@ When creating a new keystore file, you are required to give the following detail
 | Location | The name of the town or city where you are based (Optional) |
 | Country | The [two letter code](http://www.worldatlas.com/aatlas/ctycodes.htm) for the country where you are based (Optional) |
 
-Note that all names must have only letters, numbers and spaces - no other "special" characters!
+Note that all names must have only letters, numbers and spaces - no other "special" characters!
 
 Once this information is filled in and you are happy with it, press the button marked `Generate Keystore` for GameMaker to create the necessary file. This may take a moment and then you should see the key hash fields are filled-in automatically. You can now Apply/OK and you're done.
 
@@ -163,16 +163,16 @@ Do not click the `Generate Keystore` button, as that would overwrite your file! 
 
 ## Set Up Your Android Devices
 
-Inside `Target Manager` there is a column marked `Devices` and this has a small pencil button at the top. Clicking this button opens `Device Manager` on its Android page, where you can add your device(s) to deploy to when building your projects.
+Inside `Target Manager` there is a column marked `Devices` and this has a small pencil button at the top. Clicking this button opens `Device Manager` on its Android page, where you can add your device(s) to deploy to when building your projects.
 
 For GameMaker to detect your device it must be plugged into the computer using a USB cable and must have [Developer Mode and USB Debugging](https://help.gamemaker.io/hc/en-us/articles/115001534128) enabled. On Mac you will also need to have installed the [Android File Transfer App](https://www.android.com/filetransfer/).
 
 > [!IMPORTANT]
 > Once "Developer Mode" and "USB Debugging" are enabled on your device, enable the "Install via USB" option as well while you're on the correct screen
 
-Once the device is connected and unlocked for developer use, clicking the `Detect Device` button should automatically detect it and add it to the list of connected devices.
+Once the device is connected and unlocked for developer use, clicking the `Detect Device` button should automatically detect it and add it to the list of connected devices. Now ensure you click the `Apply` or `OK` button in Device Manager to save this new device.
 
-With that done you can then click the `Test Connection` button, and if the Android device is visible and correctly connected via USB then it should say "Connection Successful!"
+With that done you can then click the `Test Connection` button, and if the Android device is visible and correctly connected via USB then it should say "Connection Successful!"
 
 <br>
 
@@ -184,7 +184,7 @@ With that done you can then click the `Test Connection` button, and if the Andr
 
 ## Set Up Your Game Options
 
-Before you can test your Android games you need to set some things in `Game Options > Android`, so open that now.
+Before you can test your Android games you need to set some things in `Game Options > Android`, so open that now.
 
 Here, GameMaker gives you a dropdown to selectively target a specific version of Android. For a project that has no extensions or extra requirements you would simply pick the newest API Level you have installed. (Note that this dropdown will show all APIs you have installed, so do pick carefully if you have installed more versions than just the one we said in the Required Tools Version table.)
 
@@ -218,6 +218,8 @@ If all goes well, you should soon see your game project running on your target d
 When testing VM builds, you can also launch your game in the debugger by using the `Debug` button on GameMaker's menubar. The debugger allows you to see in detail how your game is performing, as well as set breakpoints and watch variables which will allow you to check for bugs in your code. For more information on how to use the debugger, see the manual by pressing F1 inside GameMaker or opening the `Help` menu.
 
 Note that YYC builds do not support GameMaker's debugger - if you try to debug when YYC is selected in Target Manager then this will instead show a dialog saying GameMaker will do a VM build this time.
+
+Be aware that running the debugger may require some extra permissions from the OS in terms of allowing firewall access, etc.
 
 <br>
 <hr>
