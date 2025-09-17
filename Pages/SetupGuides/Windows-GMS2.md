@@ -60,7 +60,7 @@ Once the installation is complete, Visual Studio should launch automatically. Yo
 
 ## Set Up GameMaker's Preferences
 
-When you now return to GameMaker, you need to set your values in `File > Preferences > Platform Settings > Windows`.
+When you now return to GameMaker, you need to set your values in `File > Preferences > Platform Settings > Windows`.
 
 | Preference | What You Set It To |
 | ---------- | ------------------ |
@@ -102,6 +102,8 @@ You will need to build for x64 in order to run on x64 devices.
 When testing VM builds, you can also launch your game in the debugger by using the `Debug` button on GameMaker's menubar. The debugger allows you to see in detail how your game is performing, as well as set breakpoints and watch variables which will allow you to check for bugs in your code. For more information on how to use the debugger, see the manual by pressing F1 inside GameMaker or opening the `Help` menu.
 
 Note that YYC _runs_ do not support GameMaker's debugger - if you try to debug when YYC is selected in Target Manager then this will instead show a dialog saying GameMaker will do a VM build this time. However, for Windows YYC _builds_ you can connect to the game executable at any time and use Visual Studio's debugger by following [this guide](https://help.gamemaker.io/hc/en-us/articles/21137988499741-Debugging-YYC-Builds-with-Visual-Studio).
+
+Be aware that running the debugger may require some extra permissions from the OS in terms of allowing firewall access, etc.
 
 <br>
 <hr>
