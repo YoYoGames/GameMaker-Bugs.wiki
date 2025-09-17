@@ -17,30 +17,32 @@ The VM target doesn't require you to install anything else on your computer, but
 
 **Visual Studio:**
 
-Visual Studio 2022 ([the free Community Edition](https://visualstudio.microsoft.com/vs/community/) is fine) (if required, you can use the [Visual Studio downloads archive](https://visualstudio.microsoft.com/vs/older-downloads/) to get this)
+Visual Studio 2022 - [the free Community Edition](https://visualstudio.microsoft.com/vs/community/) is fine. (If required, you can use the [Visual Studio downloads archive](https://visualstudio.microsoft.com/vs/older-downloads/) to get this.)
 
 <details>
-<summary>Visual Studio 2019 Users Click Here</summary>
+<summary><i>Visual Studio 2019 Users Click Here</i></summary>
 
-Note that this version of GameMaker supports VS 2019 also, so if you have that already you can remain on that version; however, you will not be able to build ARM64 native packages using YYC, as only VS2022 supports ARM64.
+Note that this version of GameMaker does still support VS 2019 also, so if you have 2019 already you can continue using it; however, you will not be able to build ARM64 native packages using YYC, as only VS2022 supports ARM64.
 
 Other than the image below, the install instructions for 2019 are the same as 2022, so we only refer to 2022 elsewhere in this guide.
 
-IMAGE HERE
+<img width="934" height="516" alt="VS2019Setup" src="https://github.com/user-attachments/assets/a4cae29b-d591-4f75-bebc-e7dbcbb96cc8" />
 
 Also, be aware we never saw any such issue ourselves, but a user reported that the `Just-In-Time Debugger` and the `C++ Profiling Tools` that VS will suggest by default caused VS2019 builds to fail for them in old versions of GameMaker. If you see build errors when using VS2019 and a reboot does not fix, then please uninstall those optional components and try again.
 
 </details>
 
+<br>
+
 **Inside Visual Studio:**
 
 Your install choices need to include everything shown in the image below (which is all that GameMaker requires you to install). These differ from the defaults Visual Studio will suggest, so ensure you follow the image carefully.
 
-ARM users: Be aware the image shows the required options for x86 architecture machines. On ARM architecture machines Visual Studio will automatically include two extra packages (ARM versions of the top two in the screenshot) - keep them ticked, as you will need them!
+**ARM users:** Be aware the image shows the required options for x86 architecture machines. On ARM architecture machines Visual Studio will automatically include two extra packages (ARM versions of the top two in the screenshot) - keep them ticked, as you will need them!
 
-Win 10 users: As shown in the image, Visual Studio always picks a Win 11 SDK version - keep this ticked, do not deselect it and choose an old Win 10 SDK!
+**Win 10 users:** As shown in the image, Visual Studio always picks a Win 11 SDK version - keep this ticked, do not deselect it and choose an old Win 10 SDK!
 
-IMAGE HERE
+<img width="927" height="566" alt="VS2022Setup" src="https://github.com/user-attachments/assets/c73c2d0e-3208-4879-8426-e0d7373fb811" />
 
 <br>
 <hr>
@@ -53,25 +55,12 @@ If you are asked to reboot your PC at any point during the installation process,
 
 Once the installation is complete, Visual Studio should launch automatically. You do not need to create an account in Visual Studio if you're only ever going to use it with GameMaker, so you can skip that. Pick a theme and allow Visual Studio to reach the New Project screen, then you can simply close Visual Studio, as GameMaker does not require to actually use Visual Studio thereafter.
 
-
-
-
-
-
-ARM64 Packages Do Not Run On X64
-
-Be aware that whilst an ARM64 device will run an x64 package using emulation, Windows will not run ARM64 games on x64 devices, and if you attempt to run these games you will get the following error dialog:
-
-IMAGE HERE
-
-
-
 <br>
 <hr>
 
 ## Set Up GameMaker's Preferences
 
-When you now return to GameMaker, you need to set your values in `File > Preferences > Platform Settings > Windows`.
+When you now return to GameMaker, you need to set your values in `File >Â Preferences > Platform SettingsÂ >Â Windows`.
 
 | Preference | What You Set It To |
 | ---------- | ------------------ |
@@ -98,6 +87,16 @@ If all goes well, you should soon see your game project running on your computer
 
 <br>
 
+### ARM64 Packages Do Not Run On x64
+
+Be aware that whilst an ARM64 device will run an x64 package using emulation, Windows will not run ARM64 programs on x64 devices, and if you attempt to run these you will get the following error dialog:
+
+<img width="423" height="179" alt="ARMPackagesError" src="https://github.com/user-attachments/assets/388d57e5-c62a-437a-894d-4930366864fa" />
+
+You will need to build for x64 in order to run on x64 devices.
+
+<br>
+
 ### Using The Debugger
 
 When testing VM builds, you can also launch your game in the debugger by using the `Debug` button on GameMaker's menubar. The debugger allows you to see in detail how your game is performing, as well as set breakpoints and watch variables which will allow you to check for bugs in your code. For more information on how to use the debugger, see the manual by pressing F1 inside GameMaker or opening the `Help` menu.
@@ -112,6 +111,3 @@ Note that YYC _runs_ do not support GameMaker's debugger - if you try to debug w
 Once you have finished testing and are happy with the project, then you'll want to look at creating a final executable package and publishing it to a store. This process is explained in the following Helpdesk article:
 
 [Compiling Your Windows App](https://gamemaker.zendesk.com/hc/en-us/articles/360024186151)
-
-
-
