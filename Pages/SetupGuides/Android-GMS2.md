@@ -1,6 +1,6 @@
-After installing GameMaker you can build projects for Android (which also supports Amazon Fire devices _and_ your games can be released on various manufacturer-specific stores, not just Google Play Store and Amazon).
+GameMaker can build your projects for Android (which also supports Amazon Fire devices _and_ your games can be released on various manufacturer-specific stores, not just Google Play Store and Amazon).
 
-If you open `Target Manager` by clicking the "target" button in the top right of the main window, you will see there are two output options:
+If you open `Target Manager` by clicking the "target" button near the top right corner of GameMaker you will see there are two output options:
 
 * `VM` - slower in-game performance, but quick to build each time and supports debugger builds
 * `YYC` - faster in-game performance, especially with logic-heavy games, but much slower to build each time and does not allow debugger builds
@@ -13,7 +13,7 @@ Regardless of the output that you select, you will need to add some extra build 
 ## Required Tools Versions
 
 > [!CAUTION]
-> You must always use the specific version(s) advised in the table below and do not assume newer tools than we list here "will be even better", as using newer SDK versions than GameMaker supports will quite possibly introduce build failures you could have easily avoided if you had followed this guide correctly.
+> You must always use the specific tools version(s) advised in this section and do not assume newer versions than we list here "will be even better", as using newer tools than GameMaker knows how to support might introduce build failures you would have easily avoided if you had followed this guide correctly.
 
 **Android Studio:**
 
@@ -147,6 +147,7 @@ Note that all names must have only letters, numbers and spaces - no other "sp
 
 Once this information is filled in and you are happy with it, press the button marked `Generate Keystore` for GameMaker to create the necessary file. This may take a moment and then you should see the key hash fields are filled-in automatically. You can now Apply/OK and you're done.
 
+<br>
 
 ### Importing an Existing Keystore
 
@@ -200,7 +201,7 @@ You don't need to give any further information here while you are just testing y
 
 <br>
 
-## Testing On An Android Device
+## Testing Your Projects
 
 Once the above sections are completed and you have a project ready for testing, you can open `Target Manager` and select the Target, Output and Device options that you want to use. You can then click the `Run` button on the menubar to compile the project and push it to your test device.
 
@@ -208,6 +209,14 @@ If all goes well, you should soon see your game project running on your target d
 
 > [!TIP]
 > If any build ever fails, please read ALL of the Output Window log to determine why the build failed - do not only look at the two lines at the end, as you're missing the important information which will help you fix the issue right away!
+
+<br>
+
+### Using The Debugger
+
+When testing VM builds, you can also launch your game in the debugger by using the `Debug` button on GameMaker's menubar. The debugger allows you to see in detail how your game is performing, as well as set breakpoints and watch variables which will allow you to check for bugs in your code. For more information on how to use the debugger, see the manual by pressing F1 inside GameMaker or opening the `Help` menu.
+
+Note that YYC builds do not support GameMaker's debugger - if you try to debug when YYC is selected in Target Manager then this will instead show a dialog saying GameMaker will do a VM build this time.
 
 <br>
 <hr>
