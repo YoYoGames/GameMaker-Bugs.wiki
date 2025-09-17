@@ -62,8 +62,9 @@ If you are a new Android user, then the first screen will advise you no SDK inst
 > [!CAUTION]
 > For the "Android SDK Location" value, Google's path names can get very long and go beyond Window's path length limit of 256 characters, which will cause your builds to fail.
 > Always install as close to the root folder of your drive as possible AND do not use any whitespace.
-> **Windows IDE Users**: We generally use "C:\AndroidSDK\" on our machines, but you can install the SDK onto a different drive if you wish.
-> **Mac and Ubuntu IDE Users**: We use "~/AndroidSDK/" on our machines.
+>
+> * **Windows IDE Users**: We recommend `C:\AndroidSDK\` (but you can install to a different drive root if you wish) <br>
+> * **Mac and Ubuntu IDE Users**: We recommend `~/AndroidSDK/`
 
 Note that you cannot just edit the path via the text field - you have to click the little folder button on the right and navigate through to your desired location (creating the folder, if required).
 
