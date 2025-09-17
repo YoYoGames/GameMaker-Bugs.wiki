@@ -1,0 +1,117 @@
+GameMaker can build your projects for Windows (which supports several Windows versions, plus releasing your game via Windows Store, Steam, Itch.io, and others).
+
+If you open `Target Manager` by clicking the "target" button near the top right corner of GameMaker you will see there are two output options:
+
+* `VM` - slower in-game performance, but quick to build each time and supports debugger builds
+* `YYC` - faster in-game performance, especially with logic-heavy games, but much slower to build each time and does not allow debugger builds
+
+The VM target doesn't require you to install anything else on your computer, but if you want to use the YYC target you will need to add some extra build tools to your development computer before you can continue. In this article we give the required steps to set everything up.
+
+<br>
+<hr>
+
+## Required Tools Versions
+
+> [!CAUTION]
+> You must always use the specific tools version(s) advised in this section and do not assume newer versions than we list here "will be even better", as using newer tools than GameMaker knows how to support might introduce build failures you would have easily avoided if you had followed this guide correctly.
+
+**Visual Studio:**
+
+Visual Studio 2022 ([the free Community Edition](https://visualstudio.microsoft.com/vs/community/) is fine) (if required, you can use the [Visual Studio downloads archive](https://visualstudio.microsoft.com/vs/older-downloads/) to get this)
+
+<details>
+<summary>Visual Studio 2019 Users Click Here</summary>
+
+Note that this version of GameMaker supports VS 2019 also, so if you have that already you can remain on that version; however, you will not be able to build ARM64 native packages using YYC, as only VS2022 supports ARM64.
+
+Other than the image below, the install instructions for 2019 are the same as 2022, so we only refer to 2022 elsewhere in this guide.
+
+IMAGE HERE
+
+Also, be aware we never saw any such issue ourselves, but a user reported that the `Just-In-Time Debugger` and the `C++ Profiling Tools` that VS will suggest by default caused VS2019 builds to fail for them in old versions of GameMaker. If you see build errors when using VS2019 and a reboot does not fix, then please uninstall those optional components and try again.
+
+</details>
+
+**Inside Visual Studio:**
+
+Your install choices need to include everything shown in the image below (which is all that GameMaker requires you to install). These differ from the defaults Visual Studio will suggest, so ensure you follow the image carefully.
+
+ARM users: Be aware the image shows the required options for x86 architecture machines. On ARM architecture machines Visual Studio will automatically include two extra packages (ARM versions of the top two in the screenshot) - keep them ticked, as you will need them!
+
+Win 10 users: As shown in the image, Visual Studio always picks a Win 11 SDK version - keep this ticked, do not deselect it and choose an old Win 10 SDK!
+
+IMAGE HERE
+
+<br>
+<hr>
+
+## Installing Visual Studio
+
+When you run the installer for Visual Studio you will be presented with a welcome screen where the workloads available for installation are listed. Here, click `Desktop development with C++` and then ensure the components shown in the image a little way up this page are all selected. Once you're all set, click `Install` - this will take a little while to complete.
+
+If you are asked to reboot your PC at any point during the installation process, please do so and then launch Visual Studio again yourself when your PC has restarted.
+
+Once the installation is complete, Visual Studio should launch automatically. You do not need to create an account in Visual Studio if you're only ever going to use it with GameMaker, so you can skip that. Pick a theme and allow Visual Studio to reach the New Project screen, then you can simply close Visual Studio, as GameMaker does not require to actually use Visual Studio thereafter.
+
+
+
+
+
+
+ARM64 Packages Do Not Run On X64
+
+Be aware that whilst an ARM64 device will run an x64 package using emulation, Windows will not run ARM64 games on x64 devices, and if you attempt to run these games you will get the following error dialog:
+
+IMAGE HERE
+
+
+
+<br>
+<hr>
+
+## Set Up GameMaker's Preferences
+
+When you now return to GameMaker, you need to set your values in `File > Preferences > Platform Settings > Windows`.
+
+| Preference | What You Set It To |
+| ---------- | ------------------ |
+| Visual Studio Location | * C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\VsDevCmd.bat <br> * C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\VsDevCmd.bat <br><br> Choose the one which matches the version of Visual Studio you have installed. |
+
+Note that in the table above, we assumed you have installed Visual Studio to its default location - if you chose a custom path, then you will need to ensure you point to your install correctly.
+
+> [!TIP]
+> If GameMaker says your Visual Studio installation folder cannot be found, but you're sure the path is correct, ensure that you have installed all of the correct VS components we showed in the Required Tools Version section above
+
+You can also choose which type of package to compile the final executable to by default here. "Show dialog" means it will always ask you, or you can set it to always create an NSIS Installer or always create a Zip.
+
+<br>
+<hr>
+
+## Testing Your Projects
+
+Once the above sections are completed and you have a project ready for testing, you can open `Target Manager` and select the Target, Output and Device options that you want to use. You can then click the `Run` button on the menubar to compile the project.
+
+If all goes well, you should soon see your game project running on your computer!
+
+> [!TIP]
+> If any build ever fails, please read ALL of the Output Window log to determine why the build failed - do not only look at the two lines at the end, as you're missing the important information which will help you fix the issue right away!
+
+<br>
+
+### Using The Debugger
+
+When testing VM builds, you can also launch your game in the debugger by using the `Debug` button on GameMaker's menubar. The debugger allows you to see in detail how your game is performing, as well as set breakpoints and watch variables which will allow you to check for bugs in your code. For more information on how to use the debugger, see the manual by pressing F1 inside GameMaker or opening the `Help` menu.
+
+Note that YYC _runs_ do not support GameMaker's debugger - if you try to debug when YYC is selected in Target Manager then this will instead show a dialog saying GameMaker will do a VM build this time. However, for Windows YYC _builds_ you can connect to the game executable at any time and use Visual Studio's debugger by following [this guide](https://help.gamemaker.io/hc/en-us/articles/21137988499741-Debugging-YYC-Builds-with-Visual-Studio).
+
+<br>
+<hr>
+
+## Creating Your Store Packages
+
+Once you have finished testing and are happy with the project, then you'll want to look at creating a final executable package and publishing it to a store. This process is explained in the following Helpdesk article:
+
+[Compiling Your Windows App](https://gamemaker.zendesk.com/hc/en-us/articles/360024186151)
+
+
+
