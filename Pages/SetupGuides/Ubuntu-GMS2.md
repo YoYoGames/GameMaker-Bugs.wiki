@@ -86,19 +86,19 @@ To install the required tools, please run the following commands:
 
 **Steam Runtimes**
 
-> $ sudo mkdir /opt/steam-runtime/
+> $ sudo mkdir /opt/steam-runtime/ <br>
 > $ curl https://repo.steampowered.com/steamrt-images-scout/snapshots/latest-steam-client-general-availability/com.valvesoftware.SteamRuntime.Sdk-amd64,i386-scout-sysroot.tar.gz | sudo tar -xzf - -C /opt/steam-runtime/
 
 You can control where the runtime is installed by modifying the final path at the end of that command; however, if you do so, you must also change the path in GameMaker's `Preferences > Platform Settings > Ubuntu` so that you point to your chosen location.
 
 **linuxdeploy**
 
-> $ wget https://github.com/linuxdeploy/linuxdeploy/releases/download/continuous/linuxdeploy-x86_64.AppImage
+> $ wget https://github.com/linuxdeploy/linuxdeploy/releases/download/continuous/linuxdeploy-x86_64.AppImage  <br>
 > $ sudo install -m 0755 linuxdeploy-x86_64.AppImage /usr/local/bin/linuxdeploy
 
 **AppImage**
 
-> $ wget https://github.com/AppImage/AppImageKit/releases/download/continuous/appimagetool-x86_64.AppImage
+> $ wget https://github.com/AppImage/AppImageKit/releases/download/continuous/appimagetool-x86_64.AppImage  <br>
 > $ sudo install -m 0755 appimagetool-x86_64.AppImage /usr/local/bin/appimagetool
 
 <br>
