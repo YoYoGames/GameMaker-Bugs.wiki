@@ -24,20 +24,20 @@ The VM target doesn't require you to install anything else on your computer, but
 > [!CAUTION]
 > You must always use the specific tools version(s) advised in this section and do not assume newer versions than we list here "will be even better", as using newer tools than GameMaker knows how to support might introduce build failures you would have easily avoided if you had followed this guide correctly.
 
-**Xcode:**
+**XCode:**
 
-Xcode 16 is strongly recommended, which you should get from the App Store. (If required, you can use the [Apple Developer downloads archive](https://developer.apple.com/download/all/) to get this.)
+XCode 16 is strongly recommended, which you should get from the App Store. (If required, you can use the [Apple Developer downloads archive](https://developer.apple.com/download/all/) to get this.)
 
-Therefore, you will also need macOS Sonoma 14.5 or newer in order to install Xcode 16.
+Therefore, you will also need macOS Sonoma 14.5 or newer in order to install XCode 16.
 
 <details>
-<summary><i>If Your Mac Cannnot Install Xcode 16 Click Here</i></summary>
+<summary><i>If Your Mac Cannot Install XCode 16 Click Here</i></summary>
 
-Xcode 14.1 is currently the oldest version allowed by Apple to do any notarisation uploads, so you _can_ go as far back as this, but realistically you likely should install and use at least Xcode 16 if at all possible, as iOS and tvOS submission rules require 16.
+XCode 14.1 is currently the oldest version allowed by Apple to do any notarisation uploads, so you _can_ go as far back as this, but realistically you likely should install and use at least XCode 16 if at all possible, as iOS and tvOS submission rules require 16.
 
-Xcode 14.1 allows as far back as macOS Ventura.
+XCode 14.1 allows as far back as macOS Ventura.
 
-_If even this above version of Xcode is too new to be supported by your Mac, then old GameMaker versions (such as LTS 2022) will still work for local testing on your Mac, but Apple have stopped your machine from being able to make packages you can send to other people - and there is nothing you/we can do about that._
+_If even this above version of XCode is too new to be supported by your Mac, then old GameMaker versions (such as LTS 2022) will still work for local testing on your Mac, but Apple have stopped your machine from being able to make packages you can send to other people - and there is nothing you/we can do about that._
 
 </details>
 
@@ -54,7 +54,7 @@ If you are new to Apple platform development and/or do not have a developer acco
 
 ### Create Your Certificates And App Profiles
 
-Really, you should also create any relevant app IDs/code signing certificates/device profiles that you require before proceeding also, so please see Apple's own support docs on that developer site for how to achieve this - but also be aware that Xcode will automate a lot of if for you later on in this guide (if you let it), so you may not wish to do too much in advance of following the guide and trying to build a project for the first time.
+Really, you should also create any relevant app IDs/code signing certificates/device profiles that you require before proceeding also, so please see Apple's own support docs on that developer site for how to achieve this - but also be aware that XCode will automate a lot of if for you later on in this guide (if you let it), so you may not wish to do too much in advance of following the guide and trying to build a project for the first time.
 
 <br>
 
@@ -62,22 +62,22 @@ Really, you should also create any relevant app IDs/code signing certificates/de
 
 You can find your Team ID from the "Membership details" section of your Apple Developer profile page: https://developer.apple.com/account
 
-Sign-in if requested and then scroll down the page, past the marketing preferences, to find the section you need. Keep this ID value handy, as you will need to add it into Xcode and also GameMaker later on in this guide.
+Sign-in if requested and then scroll down the page, past the marketing preferences, to find the section you need. Keep this ID value handy, as you will need to add it into XCode and also GameMaker later on in this guide.
 
 <br>
 <hr>
 
-## Installing Xcode
+## Installing XCode
 
-Once you have downloaded and installed the correct version of Xcode, you need to link it with your Apple Developer account so that it can use the required certificates to build your projects. For that you need to follow these steps:
+Once you have downloaded and installed the correct version of XCode, you need to link it with your Apple Developer account so that it can use the required certificates to build your projects. For that you need to follow these steps:
 
-1. Go to Xcode > Preferences.
+1. Go to XCode > Preferences.
 2. At the top of the window, click the Accounts button.
 3. In the lower-left corner, click the Add button (+) .
 4. Choose Add Apple ID from the pop-up menu.
 5. In the dialog that appears, enter your Apple Developer ID and password and then click Sign In.
 
-Your different certificates will now be retrieved. OOnce that finishes, select the Apple ID you just added and then on the right of the window click the Team Name and then the button `Show Details`. This should show all the different signing identity certificates options that you have just downloaded onto your Mac.
+Your different certificates will now be retrieved. Once that finishes, select the Apple ID you just added and then on the right of the window click the Team Name and then the button `Show Details`. This should show all the different signing identity certificates options that you have just downloaded onto your Mac.
 
 <br>
 <hr>
@@ -86,7 +86,7 @@ Your different certificates will now be retrieved. OOnce that finishes, select t
 
 _If you use the Mac IDE to do your builds, then you can skip this section._
 
-Windows IDE (and Ubuntu IDE users) need to set up communications between your Mac and your PC if you wish to trigger your game bulds on the remote Windows/Ubuntu machine.
+Windows IDE (and Ubuntu IDE users) need to set up communications between your Mac and your PC if you wish to trigger your game builds on the remote Windows/Ubuntu machine.
 
 You now need to set up your Mac to permit remote login and file-sharing to and from your PC. This is done by going to the `System Preferences` app and then clicking `Sharing`. Now follow these steps:
 
@@ -110,18 +110,18 @@ You now need to set up your Mac to permit remote login and file-sharing to and f
 
 _If you use the Mac IDE to do your builds you will already have a "Default" device added automatically by GameMaker, which represents the Mac you're using to run GameMaker, so unless you have a second Mac you want to build on instead you can skip this section._
 
-Windows IDE (and Ubuntu IDE users) also need to set up a Mac device to build on if you wish to trigger your game bulds on the remote Windows/Ubuntu machine.
+Windows IDE (and Ubuntu IDE users) also need to set up a Mac device to build on if you wish to trigger your game builds on the remote Windows/Ubuntu machine.
 
-Inside `Target Manager` there is a column marked `Devices` and this has a small pencil button at the top. Clicking this button opens `Device Manager` on its macOS page, where you can add your device(s) to deploy to when building your projects. Click the Add New Device button and then supply the requested details.
+Inside `Target Manager`, click first on macOS in the left column. Next, there is a column marked `Devices` and this has a small pencil button at the top. Clicking this button opens `Device Manager` on its macOS page, where you can add your device(s) to deploy to when building your projects. Click the Add New Device button and then supply the requested details.
 
 | Preference | What You Set It To |
 | ---------- | ------------------ |
 | Display Name | A friendly name of your choosing so that this device is easy to identify in `Target Manager` |
-| Host Name | The IP address or device name of the Mac system on the network - to find these, open `System Preferences` on the Mac and then open its `Network` section <br><br> NOTE: Your Mac's hostname must not have a space or apostrophe in it, and be aware that hyphens usually signify unsafe characters in the hostname have been substitued but may still block connections. If your Mac's hostname cannot be changed, use its IP address instead. | 
-| User Name and Password | The details for the macOS user account that will be used on that Mac |
+| Host Name | The IP address or device name of the Mac system on the network - to find these, open `System Preferences` on the Mac and then open its `Network` section <br><br> NOTE: Your Mac's hostname must not have a space or apostrophe in it, and be aware that hyphens usually signify unsafe characters in the hostname have been substituted but may still block connections. If your Mac's hostname cannot be changed, use its IP address instead. | 
+| User Name and Password | The details for the macOS user account that will be used to log in to that Mac |
 | Install Folder | We would recommend that you leave the value as the default whenever possible, but if you have to pick a different destination for your games you can set this here |
 
-When that is setup, you can then click the `Test Connection` button, and if you have installed all the required packages and the Mac is visible over the network, then it should say all was successful. Now ensure you click the `Apply` or `OK` button in Device Manager to save this new device.
+When that is setup, you can then click the `Test Connection` button, and if you have installed all the required packages and the Mac is visible over the network, then it should say all was successful. Now ensure you click the `Apply` or `OK` button in Device Manager to save this new device.
 
 <br>
 <hr>
@@ -130,7 +130,7 @@ When that is setup, you can then click the `Test Connection` button, and if you 
 
 You now need to set your values in `Preferences > Platform Settings > macOS`.
 
-Here, you need to specify your Team ID (which you took a note of already higher up in this guide), as this is what Xcode will use to identify you when selecting which of the signing certificates installed on your Mac are to be used.
+Here, you need to specify your Team ID (which you took a note of already higher up in this guide), as this is what XCode will use to identify you when selecting which of the signing certificates installed on your Mac are to be used.
 
 You can now click the `OK` button to close Preferences and continue on to testing a project.
 
