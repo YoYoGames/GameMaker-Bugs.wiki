@@ -2,7 +2,7 @@ GameMaker can build your projects for HTML5 (which supports all major browsers, 
 
 If you open Target Manager by clicking the "target" button near the top right corner of GameMaker you will see there is only the one output option for this target:
 
-JS - slower in-game performance than the WASM package that the GX.games will build, but quick to build each time and supports a GameMaker debugger which runs in your browser also.
+`JS` - slower in-game performance than the WASM package that the GX.games will build, but quick to build each time and supports a GameMaker debugger which runs in your browser also.
 
 In this article we give the required steps to set everything up.
 
