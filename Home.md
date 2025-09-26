@@ -10,17 +10,20 @@ This wiki also contains comprehensive information on how and when to send us a b
 
 ## Required SDKs
 
-See the specific page for your chosen IDE + Runtime release in the sidebar.
+See the page for your chosen GameMaker release in the sidebar. Use the notes documented there and follow the links to the specific versions of the various setup guides as required by _that_ GameMaker version, to ensure your GameMaker installation is always working properly.
 
-Use the tools versions and notes documented there, along with the setup guides mentioned below, to ensure your GameMaker installation is working properly.
+<br>
+
+> [!NOTE]
+> For releases before 2024.13 you will need to see the original versions of these pages on the Helpdesk, rather than the new-style guides found here.
 
 <br>
 
 ## Platform Setup Guides
 
-See the various setup guides in the sidebar for full instructions on how to actually set up the various third-party tools you chosen platform requires.
+You can also see the various setup guides listed in the sidebar; however, rather than using the sidebar to access them, we strongly recommend always using the links found in the specific Required SDKs page for your chosen GameMaker version.
 
-Always ensure you're using the versions that we say in the specific Required SDKs page for your GameMaker version!
+(If you access the guides directly, then this will always be the latest content, which may give information not suitable for older GameMaker releases.)
 
 <br>
 
