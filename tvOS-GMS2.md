@@ -49,26 +49,30 @@ Inside `Target Manager`, click first on tvOS in the left column. Next, there is 
 
 The dropdown in the top-left allows you to select from the different available macOS machines that have been added for building. Ensure this shows the correct Mac you wish to connect to. (If you're using the Mac IDE and you haven't added additional Mac build machines, then the dropdown will just show "Default".)
 
-Once your Mac is selected, clicking `Detect Devices` will automatically populate `Device Manager` with all the available iOS devices found by Xcode on that machine. After your devices have been discovered, they will be listed and you can choose to rename the `Display Name` of each device (this will only affect what is shown in `Target Manager` - it won't change anything inside Xcode).
+Once your Mac is selected, clicking `Detect Devices` will automatically populate `Device Manager` with all the available iOS devicesÂ found by Xcode on that machine. After your devices have been discovered, they will be listed and you can choose to rename the `Display Name` of each device (this will only affect what is shown in `Target Manager` - it won't change anything inside Xcode).
 
 When that is setup, you can then click the `Test Connection` button, and if all is setup correctly it should say all was successful. Now ensure you click the `Apply` or `OK` button in Device Manager to save this new device.
 
 <details>
 <summary><i>If No Devices Are Found, Click Here</i></summary>
+<br>
 
 Do a connection test to the Mac itself and make sure this is still successful (use the macOS section of `Device Manager`). If this works, then the tvOS detection problem is likely an issue where Xcode has not been started on your Mac recently and so does not have its device list ready to send back to GameMaker. Simply open Xcode on your Mac, wait a couple of minutes, and then try detecting devices again.
 
-If a physical device connected to the Mac is still not being detected, check `Xcode > Window > Devices`. Ensure that the device is shown here (if it isn't, then something is wrong with the physical connection to the Mac) and that there isn't a spinning circle icon next to the device. If there is a spinning circle, Xcode is processing the device's contents and you will need to wait for this process to finish before your device will be sent back to GameMaker when you click the `Detect Devices` button.
+If a physical device connected to the Mac is still not being detected, check `Xcode > WindowÂ > Devices`. Ensure that the device is shown here (if it isn't, then something is wrong with the physical connection to the Mac) and that there isn't a spinning circle icon next to the device. If there is a spinning circle, Xcode is processing the device's contents and you will need to wait for this process to finish before your device will be sent back to GameMaker when you click the `Detect Devices` button.
 
+<br>
 </details>
 
 <details>
 <summary><i>For Info About Simulators, Click Here</i></summary>
+<br>
 
 Note that not only will any physical devices connected to the Mac be detected, but the different simulator devices in Xcode will also be listed, and you can target them like you can any physical device. However, you need to be aware that simulators give different performance levels to real devices and don't show real-world issues, so you really, really, really should test with real devices before you prep all store submissions!
 
 When targeting a simulated device, you likely want to launch the simulator first from `Device Manager` before starting the builds to test your projects inside GameMaker, as otherwise this will typically cause a lengthy build delay, which might in some cases cause the build to fail - especially if your Mac has low amounts of RAM.
 
+<br>
 </details>
 
 <br>
@@ -82,7 +86,7 @@ You now need to set your values in `Preferences > Platform Settings > tvOS`.
 | ---------- | ------------------ |
 | macOS Install Path | Where to save the packages on your Mac - the default value should be fine, but you can change if required |
 | Default Team Identifier | Fill in your Team ID (which is the same as you set already on macOS's Preferences screen) |
-| Suppress Build And Run | Enabling this changes GameMaker's build process to simply generate your Xcode project and then open this on your Mac so you can then continue working on your project in Xcode itself and you will need to actually build the project yourself inside Xcode before it will run on your device - this route is very useful if you use extensions and need to tweak your app's permissions or you have any other custom behaviours you want to enable in your projects | 
+| Suppress Build And Run | Change GameMaker's build process to generate your XCode project, open it in XCode on your Mac automatically, then stop so you can work in Xcode itself before building the game when you're ready - this route is very useful if you use extensions and need to tweak your app's permissions or you have any other custom behaviours you want to enable in your projects | 
 
 <br>
 <hr>
@@ -108,17 +112,19 @@ Note that if you're supplying an _intended_ bundle name it has to be in a specif
 
 Once the above sections are completed and you have a project ready for testing, you can open `Target Manager` and select the Target, Output and Device options that you want to use. You can then click the `Run` button on the menubar to compile the project.
 
-The first time you compile a project, Xcode should generate (or retrieve) the required Provisioning Profile for the project/device, so that the package can be deployed onto your testing device(s).
+TheÂ first time you compile a project, Xcode should generate (or retrieve) the requiredÂ Provisioning Profile for the project/device, so that the package can be deployed onto your testing device(s).
 
 <details>
 <summary><i>Issues With Missing Provisioning Profiles, Click Here</i></summary>
+<br>
 
-Try enabling "Suppress build and run" in GameMaker's tvOS Preferences and then running the build directly in Xcode. On your Mac, your project will open inside Xcode and the initial page of its settings should look something like the image below.
+Try enabling "Suppress build and run" in GameMaker's tvOS Preferences and then running the build directly in Xcode. On your Mac, your project will open inside Xcode and the "Signing" section its settings should look something like the image below:
 
-[IMAGE HERE]
+<img width="626" height="548" alt="ProvisioningProfile" src="https://github.com/user-attachments/assets/9da590ae-f568-46cf-9546-c0fe808343c6" />
 
 Once your profile has been generated and you have managed to run your game once using Xcode, you should be able to un-tick the suppress option again in GameMaker and do further builds just fine.
 
+<br>
 </details>
 
 If all goes well, you should soon see your game project running on your tvOS device! (Or, if you enabled the suppress Preference, Xcode will open on your Mac and load the new project.)
@@ -135,6 +141,15 @@ When testing VM builds, you can also launch your game in the debugger by using t
 Note that YYC builds do not support GameMaker's debugger - if you try to debug when YYC is selected in Target Manager then this will instead show a dialog saying GameMaker will do a VM build this time.
 
 Be aware that running the debugger may require some extra permissions from the OS in terms of allowing firewall access, etc.
+
+<br>
+<hr>
+
+## tvOS Platform-Specific Features To Be Aware Of
+
+Before continuing development of your game, we recommend that you take a look at the following companion Helpdesk article, which outlines some of the features and challenges that developing for tvOS represents:
+
+[tvOS: Features and Considerations](https://gamemaker.zendesk.com/hc/en-us/articles/360026731092)
 
 <br>
 <hr>
