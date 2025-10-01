@@ -176,7 +176,7 @@ Be aware that running the debugger may require some extra permissions from the O
 
 Once you have finished testing and are happy with the project, then you'll want to look at creating a final executable package and publishing it to a web hosting service. This process is explained in the following Helpdesk articles:
 
-[How to Publish Your Game to GX.games](https://gamemaker.io/en/tutorials/publish-to-gxc-tutorial)
+[How to Publish Your Game to GX.games](https://gamemaker.io/en/tutorials/publish-to-gxgames-tutorial)
 
 [How to Publish A Mobile Game to GX.games](https://gamemaker.io/en/tutorials/publish-mobile-games-for-free)
 
