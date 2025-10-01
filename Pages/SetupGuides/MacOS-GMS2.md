@@ -110,11 +110,11 @@ You now need to set up your Mac to permit remote login and file-sharing to and f
 
 _If you use the Mac IDE to do your builds you will already have a "Default" device added automatically by GameMaker, which represents the Mac you're using to run GameMaker, so unless you have a second Mac you want to build on instead you can skip this section._
 
-Windows IDE (and Ubuntu IDE users) also need to set up a Mac device to build on if you wish to trigger your game builds on the remote Windows/Ubuntu machine.
+Windows IDE (and Ubuntu IDE users) need to set up a Mac device to build on if you wish to trigger your game builds on the remote Windows/Ubuntu machine.
 
 Inside `Target Manager`, click first on macOS in the left column. Next, there is a column marked `Devices` and this has a small pencil button at the top. Clicking this button opens `Device Manager` on its macOS page, where you can add your device(s) to deploy to when building your projects. Click the Add New Device button and then supply the requested details.
 
-| Preference | What You Set It To |
+| Value | What You Set It To |
 | ---------- | ------------------ |
 | Display Name | A friendly name of your choosing so that this device is easy to identify in `Target Manager` |
 | Host Name | The IP address or device name of the Mac system on the network - to find these, open `System Preferences` on the Mac and then open its `Network` section <br><br> NOTE: Your Mac's hostname must not have a space or apostrophe in it, and be aware that hyphens usually signify unsafe characters in the hostname have been substituted but may still block connections. If your Mac's hostname cannot be changed, use its IP address instead. | 
@@ -130,7 +130,10 @@ When that is setup, you can then click the `Test Connection` button, and if you 
 
 You now need to set your values in `Preferences > Platform Settings > macOS`.
 
-Here, you need to specify your Team ID (which you took a note of already higher up in this guide), as this is what XCode will use to identify you when selecting which of the signing certificates installed on your Mac are to be used.
+| Preference | What You Set It To |
+| ---------- | ------------------ |
+| Default Team Identifier | Here, you need to specify your Team ID (which you took a note of already higher up in this guide), as this is what XCode will use to identify you when selecting which of the signing certificates installed on your Mac are to be used |
+| Automatic Packaging Choice | Optional, but if you know you will only require a certain packaging type, then you can set this once here and not be asked to pick each build thereafter |
 
 You can now click the `OK` button to close Preferences and continue on to testing a project.
 
