@@ -17,10 +17,11 @@
 * **[Android (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Android-GMS2)**
 * **[GX.games (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/GX.Games-GMS2)**
 * **[HTML5 (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/HTML5-GMS2)**
+* **[iOS (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/iOS-GMS2)**
 * **[macOS (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/MacOS-GMS2)**
+* **[tvOS (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/tvOS-GMS2)**
 * **[Ubuntu (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Ubuntu-GMS2)**
 * **[Windows (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Windows-GMS2)**
-* More Coming Soon...
 
 ## Reporting Bugs
 
