@@ -1,6 +1,6 @@
-GameMaker can build your projects for macOS (which supports Apple's App Store, plus releasing your game via Steam, Itch.io, and others).
+GameMaker supports macOS (which includes Apple's App Store, plus releasing your game via Steam, Itch.io, and others).
 
-If you open `Target Manager` by clicking the "target" button near the top right corner of GameMaker you will see there are two output options:
+`Target Manager` (near the top-right corner of GameMaker) contains two export options for this platform:
 
 * `VM` - slower in-game performance, but quick to build each time and supports debugger builds
 * `YYC` - faster in-game performance, especially with logic-heavy games, but much slower to build each time and does not allow debugger builds
@@ -138,7 +138,7 @@ You now need to set your values in `Preferences > Platform Settings > macOS`.
 You can now click the `OK` button to close Preferences and continue on to testing a project.
 
 > [!TIP]
-> If you are also going to iOS or tvOS development, then as well as configuring macOS, make sure you _also_ configure iOS/tvOS just now, as it's the same Team ID value you will need to fill in on those tabs also.)
+> If you are also going to iOS or tvOS development, then as well as configuring macOS, make sure you _also_ configure iOS/tvOS just now, as it's the same Team ID value you will need to fill in on those tabs.
 
 <br>
 <hr>
