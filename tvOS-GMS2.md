@@ -1,4 +1,4 @@
-GameMaker supports iOS and releasing your games on Apple's App Store.
+GameMaker supports tvOS and releasing your games on Apple's App Store.
 
 `Target Manager` (near the top-right corner of GameMaker) contains two export options for this platform:
 
@@ -100,7 +100,7 @@ Note that there are many other Options available to you, which you can set later
 | Option | What You Set It To |
 | ---------- | ------------------ |
 | Display Name | A friendly name for you game/app - note that you should be careful with formatting characters, emoji's, etc., as these could cause build errors |
-| Bundle Name | If you have already set your app up on your Apple Developer profile and generated an App ID and signing certificate, etc., then enter the bundle name you created (alternatively, Xcode will automate some of this for you if you supply your _intended_ app name and then do a build, but we recommend using the website and controlling everything yourself) |
+| Bundle Name | If you have already set your app up on your Apple Developer profile and generated an App ID and signing certificate, etc., then enter the bundle name you created (alternatively, XCode will automate some of this for you if you supply your _intended_ app name and then do a build, but we recommend using the website and controlling everything yourself) |
 | Default Team Identifier | If you have already set this in Preferences, then just leave it blank here, but if you need to force an override (perhaps you're doing contract work on someone else's game), then set your ID here |
 
 Note that if you're supplying an _intended_ bundle name it has to be in a specific format, which is a "reverse URL format" string (like GameMaker's default value "com.company.game").
