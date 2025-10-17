@@ -1,11 +1,11 @@
-GameMaker can build your projects for Ubuntu (which supports several Ubuntu versions and allows releasing your game via Steam, Itch.io, and others).
+GameMaker supports Ubuntu (which includes several Ubuntu versions and allows releasing your game via Steam, Itch.io, and others).
 
-If you open `Target Manager` by clicking the "target" button near the top right corner of GameMaker you will see there are two output options:
+`Target Manager` (near the top-right corner of GameMaker) contains two export options for this platform:
 
 * `VM` - slower in-game performance, but quick to build each time and supports debugger builds
 * `YYC` - faster in-game performance, especially with logic-heavy games, but much slower to build each time and does not allow debugger builds
 
-The VM target doesn't require you to install anything else on your computer, but if you want to use the YYC target you will need to add some extra build tools to your development computer before you can continue. In this article we give the required steps to set everything up.
+Regardless of the output that you select, you will need to add some extra build tools to your development computer before you can continue. In this article we give the required steps to set everything up.
 
 > [!IMPORTANT]
 > Other Linux distros _can_ generally be used for building projects and should run games made with GameMaker just fine, but this is not officially supported and you may need to investigate the setup of your machine yourself if you have any problems.
