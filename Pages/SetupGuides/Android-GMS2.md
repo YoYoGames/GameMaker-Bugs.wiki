@@ -1,6 +1,6 @@
 GameMaker supports Android (which includes Amazon Fire devices _and_ your games can be released on various manufacturer-specific stores, not just Google Play Store and Amazon).
 
-If you open `Target Manager` near the top right corner of GameMaker you will see there are two options for this target:
+`Target Manager` (near the top-right corner of GameMaker) contains two export options for this platform:
 
 * `VM` - slower in-game performance, but quick to build each time and supports debugger builds
 * `YYC` - faster in-game performance, especially with logic-heavy games, but much slower to build each time and does not allow debugger builds
