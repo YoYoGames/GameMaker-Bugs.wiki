@@ -2,9 +2,9 @@ GameMaker can build your projects and publish them on the free GX.Games game-hos
 
 Be aware that the game export file is actually a WASM package and therefore supports all major browsers, plus releasing your game on your own website or via Itch.io, Newgrounds, and other browser-based game-hosting platforms.
 
-Note also that GX is a high-performance, compiled package with in-game functionality and behaviours more similar to Windows, macOS, etc., than it is to the HTML5 target, despite being a "browser" platform.
+Note also that this is a high-performance, compiled package with in-game functionality and behaviours more similar to Windows, macOS, etc., than it is to the HTML5 target, despite being a "browser" platform.
 
-If you open `Target Manager` by clicking the "target" button near the top right corner of GameMaker you will see there are two output options:
+`Target Manager` (near the top-right corner of GameMaker) contains two export options for this platform:
 
 * `VM` - slower in-game performance, but quick to build each time and supports debugger builds
 * `YYC` - faster in-game performance, especially with logic-heavy games, but much slower to build each time and does not allow debugger builds
@@ -46,7 +46,7 @@ Emscripten is supported on Windows, macOS and Ubuntu OS, so it doesn't matter wh
 _Mac IDE and Ubuntu IDE users, there are very similar steps you will take, but enough differences in how to get the packages that you should refer to the Emscripten guide we linked above._
 
 > [!CAUTION]
-> When doing GX.games YYC builds using the Windows IDE, GameMaker will always automatically disable the use of subst for that build, as the Emscripten tools do not like these temporary drives and short file paths being used - you must take care with the length of your project's name, save location, and all asset names in your project, so that you stay within Windows' 260 character path limit
+> When doing GX.games YYC builds using the Windows IDE, GameMaker will always automatically disable the use of `subst` for that build, as the Emscripten tools do not like these temporary drives and short file paths being used - you must take care with the length of your project's name, save location, and all asset names in your project, so that you stay within Windows' 260 character path limit
 
 <br>
 <hr>
@@ -84,7 +84,7 @@ Once the clone operation is complete you can close your git client.
 
 ### Activate The Correct Version
 
-Now, open a regular Command Prompt in Windows (the "cmd" application), change into the directory we cloned the repository into in the section above, and then perform the actual installation. So, for our example location of "C:\EmscriptenSDK", that would be the two commands:
+Now, open a regular Command Prompt in Windows (the `cmd` application), change into the directory we cloned the repository into in the section above, and then perform the actual installation. So, for our example location of "C:\EmscriptenSDK", that would be the two commands:
 
 > `c:` <br>
 > `cd EmscriptenSDK`
@@ -97,7 +97,7 @@ Then, when you're in the correct location for your install, run the two commands
 This results in a working installation on Windows.
 
 > [!TIP]
-> Android developers: One thing to note is that your cmd shows that the Emscripten SDK will modify your JAVA\_HOME variable by default - we have never seen any issues, but **your** Android setup _might_ need you to change this back to some other path once the Emscripten SDK install is complete
+> Android developers: One thing to note is that your cmd will say that the Emscripten SDK modifies your JAVA\_HOME variable - we have never seen any issues, but **your** Android setup _might_ need you to change this back to some other path once the Emscripten SDK install is complete
 
 <br>
 
