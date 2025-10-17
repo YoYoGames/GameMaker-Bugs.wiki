@@ -1,6 +1,6 @@
-GameMaker can build your projects for Windows (which supports several Windows versions, plus releasing your game via Windows Store, Steam, Itch.io, and others).
+GameMaker supports Windows (which includes several Windows versions, plus releasing your game via Windows Store, Steam, Itch.io, and others).
 
-If you open `Target Manager` by clicking the "target" button near the top right corner of GameMaker you will see there are two output options:
+`Target Manager` (near the top-right corner of GameMaker) contains two export options for this platform:
 
 * `VM` - slower in-game performance, but quick to build each time and supports debugger builds
 * `YYC` - faster in-game performance, especially with logic-heavy games, but much slower to build each time and does not allow debugger builds
