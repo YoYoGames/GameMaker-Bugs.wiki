@@ -1,8 +1,8 @@
-GameMaker can build your projects for HTML5 (which supports all major browsers, plus releasing your game on your own website or via Itch.io, Newgrounds, and other browser-based game-hosting platforms).
+GameMaker supports HTML5 (which includes all major browsers, plus releasing games on your own website or via Itch.io, Newgrounds, and other browser-based game-hosting platforms).
 
-If you open Target Manager by clicking the "target" button near the top right corner of GameMaker you will see there is only the one output option for this target:
+`Target Manager` (near the top-right corner of GameMaker) contains the one export option for this platform:
 
-`JS` - slower in-game performance than the WASM package that the GX.games will build, but quick to build each time and supports a GameMaker debugger which runs in your browser also.
+`JS` - slower in-game performance than the GX.games platform, but quick to build each time and also supports a GameMaker debugger which runs in your browser.
 
 In this article we give the required steps to set everything up.
 
