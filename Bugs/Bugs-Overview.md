@@ -154,6 +154,26 @@ Always review your tools are correct. See the Required SDKs guide specific to yo
 <br>
 <hr>
 
+## If You Still Need To Report Your New Bug
+
+#### Link Your GitHub Account So You Can Get Progress/Replies
+
+[Read this page](https://github.com/YoYoGames/GameMaker-Bugs/wiki/GitHub-Account-Linking)
+
+#### Read How To Use The Bug-Reporter Tool
+
+[Read this page](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Reporting-Bugs-Via-The-IDE)
+
+#### Should You Send A Sample Project?
+
+[Read this page](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Why-Send-Sample-Projects)
+
+> [!TIP]
+> If your issue is with importing a sprite/sound/included file, etc., **always** attach the original source file, otherwise there's very little we can do with your report
+
+<br>
+<hr>
+
 ## Questions About Our Processes And Privacy Policy
 
 #### Why Do You Collect This Info?
