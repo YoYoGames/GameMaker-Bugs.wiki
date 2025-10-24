@@ -79,6 +79,9 @@ Once you have downloaded and installed the correct version of XCode, you need to
 
 Your different certificates will now be retrieved. Once that finishes, select the Apple ID you just added and then on the right of the window click the Team Name and then the button `Show Details`. This should show all the different signing identity certificates options that you have just downloaded onto your Mac.
 
+>[!Note]
+In **XCode 26** the account Settings can be now found in XCode > Settings > Apple Accounts. From there you should be able to add your Apple Developer account.
+
 <br>
 <hr>
 
