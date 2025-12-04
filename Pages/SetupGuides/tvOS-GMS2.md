@@ -21,7 +21,7 @@ Both targets require you to install XCode on a Mac and also set up certificates 
 
 ## Set Up Your Mac For tvOS Development
 
-Even though this FAQ is for tvOS, the first thing to do is to ensure that you have followed the macOS development setup guide at least as far down as the end of the section "Testing Your Projects".
+Even though this FAQ is for tvOS, the first thing to do is to ensure that you have followed [the macOS development setup guide](https://github.com/YoYoGames/GameMaker-Bugs/wiki/MacOS-GMS2) at least as far down as the end of the section "Testing Your Projects".
 
 This will ensure your Mac and your XCode installation are ready for use - and if you're using the Windows/Ubuntu IDE to do your actual development work, that your other computer can talk to the Mac and transfer your files over during builds.
 
