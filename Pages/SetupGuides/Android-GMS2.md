@@ -197,6 +197,8 @@ _Should you need to customise any of the other fields, always refer to what you 
 | Target SDK | This actually has nothing to do with how your app is compiled or which API(s) you can utilise - instead, it indicates that you have tested your app on (up to and including) the version you specify. This is simply to give the Android OS an idea of how it should handle your app in terms of OS features. For all practical purposes, most apps are going to want to set Target SDK to the latest released version of the API (as used by the Compile SDK setting). This will ensure your app works as well as possible on the most recent Android devices. |
 | Minimum SDK | The minimum API level that will run your project. The default value GameMaker sets will generally be fine, but if you add extensions, then they may require a higher minimum API level and so you would need to raise the value here. <br><br> (Your build would fail with a suitable error message telling you that a certain number is required.) |
 
+IMPORTANT! All apps for Google Play must be built with acceptable Target SDK and Minimum SDK values](https://developer.android.com/google/play/requirements/target-sdk)
+
 You don't need to give any further information here while you are just testing your projects, so you can close `Game Options` now.
 
 <br>
@@ -226,6 +228,90 @@ Be aware that running the debugger may require some extra permissions from the O
 
 ## Creating Your Store Packages
 
-Once you have finished testing and are happy with the project, then you'll want to look at creating a final executable package and publishing it to a store. This process is explained in the following Helpdesk article:
+Once you have finished testing and are happy with the project, then you'll want to look at creating a final executable package and publishing it to a store; however, there are several steps you now need to perform before you make that package.
 
-[Compiling Your Android App](https://help.gamemaker.io/hc/en-us/articles/115001624867-Compiling-Your-Android-App)
+We will only cover the essentials here, but you can find complete information for each section of Android's Game Options from the [GameMaker manual](https://manual.yoyogames.com/#t=Settings%2FGame_Options%2FAndroid.htm) and we'd recommend reviewing everything before you submit each new game for the first time.
+
+<br>
+
+### Review Your Publishing Information
+
+The product information values in `Game Options > Android > General` will be used to define how the product will be identified on the store being uploaded to, and you should give it a Display Name (which will be used on the Store and for the Icon name on Devices), a version number (always greater than any previous version you may have uploaded), as well as a unique Package Identifier.
+
+The Package Identifier uniquely identifies your app on the device and in different stores. This ID is a reverse-URL format string in the style "com.companyname_._gamename_", where the middle bit is usually your company/team name and is the same for all your store packages. For example:
+ "com.gamemaker.windywoods" and "com.gamemaker.match3".
+
+> [!IMPORTANT]
+> If you want to upload a new version of your app, the application ID must be the same as the original package file you uploaded. If you change the application ID, the different stores will treat your next submission as a completely new app. So once you publish your app, you should **never** change the application ID.
+
+<br>
+
+### Review Which Device Architectures You Want To Support
+
+With the architectures section in `Game Options > Android > General` you can select the CPU types you want the game to target. You may think the obvious choice is to select them all to get the widest coverage of devices; however, supporting each different target architecture adds to the size of your final package and so may be considered extra bulk for little gain - especially with bigger projects that may not run well on lower-end devices anyway, or on devices that are only popular in territories your game does not support. 
+
+> [!IMPORTANT]
+> For submitting to Google Play you must have the Arm64 architecture enabled, otherwise, you will get an error when trying to review your uploaded .aab file that it does not support 64bit devices.
+
+<br>
+
+### Review What Graphics Capabilities You Need
+
+`Game Options > Android > General` has a few settings that you should review for the best performance for your players.
+
+**Screen Colour Depth**: 24bit makes any gradients and glows much smoother and have less obvious "banding", but it comes with a cost as it will also impact on performance. _Be aware choosing 24bit does not mean that your project won't run on a device with a 16-bit colour display; it will, but it may mean it's using extra resources for no gain._
+
+**Device Support**: Do you want to target only devices with a dedicated GPU or all devices. Your choice depends entirely on your game's needs, but if it is using any surfaces, extended blend modes, 3D graphics, or is a large resolution project (like 1080p or higher) then you probably want to only support devices with a GPU.
+
+**Texture Page Size**: Again, this depends on your own game's needs, but given how fragmented the Android market is you are probably better off choosing a smaller size than a larger size (if in doubt, simply leave it at 1024x1024). However, be aware choosing too small a size may impact performance as it can increase the texture swaps required, whereas too large a size may mean that your graphics get distorted on devices that have less VRAM (and so the texture is scaled down to fit in memory and then scaled back up to be drawn). _Ideally, you should have a low-end and a high-end device to test your game with before submitting anything._
+
+<br>
+
+### Add Your Custom Icons And Splash Images
+
+Still in `Game Options`, it's obviously important that you set the different promotional images that your game will use.
+
+On the `Icons` and `Images` sections, each image should be authored as a PNG file and set to the size given. You can use the Tools menu's "Generate Project Images" tool to speed up creating your icons and splashes and setting them as used in Game Options.
+
+On the `Adaptive Icons` section you have to supply a background and a foreground and then GameMaker will generate the various sizes for you. Note that the operating system on your player's devices will have some level of control over how the icons are actually displayed, so bear this in mind before placing important elements at the edges of your background/foreground.
+
+<br>
+
+### Review The Permissions Your App Will ask For
+
+In most cases, you should not have to change anything in `Game Options > Android > Permissions` because these should be set automatically for you when using GameMaker functions, but if you are using any third party extensions then you may have to select a permission manually. (See the documentation that comes with any extensions you're using in this project.)
+
+In general, you want to only require what's absolutely necessary, as your player may be reluctant to install your game if they don't agree you need certain permissions.
+
+<br>
+
+### Using Google Play Licensing?
+
+If you plan on implementing this Google Play protection extension, review whether you have set your app correctly on the store and gotten your licensing key, then made sure this key is correctly added inside `Game Options > Android > Packaging`.
+
+<br>
+<hr>
+
+## Compiling Your Game
+
+Once you have the Game Options correctly set up you are ready to compile your game as an APK for testing on your own developer-unlocked devices or as an AAB ("Android App Bundle") for uploading to a store. 
+
+You can compile the game using either VM or YYC, although we recommend that final executables always use YYC as, although it will take longer to build the project, it can give an important boost to in-game performance for your players.
+
+Select the file type and the save folder, and then the compilation of your game will begin. You should note that the compile process may need to connect to the internet to download additional files and tools, which in turn may prompt a firewall alert - if this happens you should allow the connection otherwise the build will fail. After the game has finished compiling, GameMaker will open the folder containing the created package, ready for you to upload.
+
+Once you have your package built you are ready to publish your game to any one of the numerous Android stores.
+
+<br>
+<hr>
+
+### Quick Info On Using Google Play Or Amazon
+
+The main store is of course Google Play and Amazon is also very popular. Be aware that both of them require you to sign up as a developer and pay a joining fee beforehand. Once you've signed up, you will normally have to make an "App Listing", fill out some details and upload promotional assets, and then upload your game(s) for review by the store and eventually for releasing when all is ready.
+
+You can find out more from the links below:
+
+[Amazon Developer Services](https://developer.amazon.com/)
+[Google Play Developer Console](https://play.google.com/apps/publish/)
+
+Both of them have their own documentation as to the current submission process and what they require your game to support (or, indeed, what your game must **not** do), so please do see your chosen store's own docs if you need guidance on actually submitting, private testing, their review processes, and what you need to do for managing your releases.
