@@ -311,7 +311,7 @@ The main store is of course Google Play and Amazon is also very popular. Be awar
 
 You can find out more from the links below:
 
-[Amazon Developer Services](https://developer.amazon.com/)
-[Google Play Developer Console](https://play.google.com/apps/publish/)
+* [Amazon Developer Services](https://developer.amazon.com/) <br>
+* [Google Play Developer Console](https://play.google.com/apps/publish/)
 
 Both of them have their own documentation as to the current submission process and what they require your game to support (or, indeed, what your game must **not** do), so please do see your chosen store's own docs if you need guidance on actually submitting, private testing, their review processes, and what you need to do for managing your releases.
