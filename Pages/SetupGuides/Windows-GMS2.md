@@ -20,7 +20,7 @@ The VM target doesn't require you to install anything else on your computer, but
 Visual Studio 2022 is intended, but [the free 2026 Community Edition](https://visualstudio.microsoft.com/vs/community/) is also fine. (If required, you can use the [Visual Studio downloads archive](https://visualstudio.microsoft.com/vs/older-downloads/) to get 2022 and older versions.)
 
 <details>
-<summary><i>Visual Studio 2026 Community Users Click Here</i></summary>
+<summary><i>Visual Studio 2026 Users Click Here</i></summary>
 
 Other than values shown in the image below, the install instructions for 2026 are the same as said on the rest of this page, so we only refer to the newer versions elsewhere in this guide.
 
