@@ -48,7 +48,7 @@ Also, be aware we never saw any such issue ourselves, but a user reported that t
 
 Your install choices need to include everything shown in the image below (which is all that GameMaker requires you to install). These differ from the defaults Visual Studio will suggest, so ensure you follow the image carefully.
 
-As each version of this image used on this page shows, you *must* pick/keep the v142 (VS 2019) build tools, regardless of whether you're using 2019/2022/2026.
+You *must* pick/keep the v142 (VS 2019) build tools, as shown below, regardless of whether you're using 2019/2022/2026.
 
 **ARM users:** Be aware the image shows the required options for x86 architecture machines. On ARM architecture machines Visual Studio will automatically include two extra packages (ARM versions of the top two in the screenshot) - keep them ticked, as you will need them!
 
