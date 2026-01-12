@@ -17,14 +17,24 @@ The VM target doesn't require you to install anything else on your computer, but
 
 **Visual Studio:**
 
-Visual Studio 2022 - [the free Community Edition](https://visualstudio.microsoft.com/vs/community/) is fine. (If required, you can use the [Visual Studio downloads archive](https://visualstudio.microsoft.com/vs/older-downloads/) to get this.)
+Visual Studio 2022 is intended, but [the free 2026 Community Edition](https://visualstudio.microsoft.com/vs/community/) is also fine. (If required, you can use the [Visual Studio downloads archive](https://visualstudio.microsoft.com/vs/older-downloads/) to get 2022 and older versions.)
+
+<details>
+<summary><i>Visual Studio 2026 Community Users Click Here</i></summary>
+
+Other than values shown in the image below, the install instructions for 2026 are the same as said on the rest of this page, so we only refer to the newer versions elsewhere in this guide.
+
+<img width="934" height="516" alt="VS2026Setup" src="https://github.com/user-attachments/assets/b0fcddaa-e6b9-41df-950e-429023898168" />
+
+<br>
+</details>
 
 <details>
 <summary><i>Visual Studio 2019 Users Click Here</i></summary>
 
-Note that this version of GameMaker does still support VS 2019 also, so if you have 2019 already you can continue using it; however, you will not be able to build ARM64 native packages using YYC, as only VS2022 supports ARM64.
+Note that this version of GameMaker does still support VS 2019 also, so if you have 2019 already you can continue using it; however, you will not be able to build ARM64 native packages using YYC, as only VS2022+ support ARM64.
 
-Other than the image below, the install instructions for 2019 are the same as 2022, so we only refer to 2022 elsewhere in this guide.
+Other than values shown in the image below, the install instructions for 2019 are the same as said on the rest of this page, so we only refer to the newer versions elsewhere in this guide.
 
 <img width="934" height="516" alt="VS2019Setup" src="https://github.com/user-attachments/assets/a4cae29b-d591-4f75-bebc-e7dbcbb96cc8" />
 
@@ -64,9 +74,9 @@ When you now return to GameMaker, you need to set your values in `File > Prefere
 
 | Preference | What You Set It To |
 | ---------- | ------------------ |
-| Visual Studio Location | * C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\VsDevCmd.bat <br> * C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\VsDevCmd.bat <br><br> Choose the one which matches the version of Visual Studio you have installed. |
+| Visual Studio Location | C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\VsDevCmd.bat <br><br> VS 2026 users, you need to change that "2022" to be "18". VS 2019 users, you need to change "2022" to be "2019" |
 
-Note that in the table above, we assumed you have installed Visual Studio to its default location - if you chose a custom path, then you will need to ensure you point to your install correctly.
+Note that in the table above, we assumed you have installed Visual Studio Community to its default location - if you chose a custom path, or if you're using Professional rather than Community, then you will of course need to ensure you modify this path point to your install correctly.
 
 > [!TIP]
 > If GameMaker says your Visual Studio installation folder cannot be found, but you're sure the path is correct, ensure that you have installed all of the correct VS components we showed in the Required Tools Version section above
