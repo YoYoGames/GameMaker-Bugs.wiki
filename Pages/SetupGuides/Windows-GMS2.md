@@ -24,7 +24,7 @@ Visual Studio 2022 is intended, but [the free 2026 Community Edition](https://vi
 
 Other than values shown in the image below, the install instructions for 2026 are the same as said on the rest of this page, so we only refer to the newer versions elsewhere in this guide.
 
-<img width="934" height="516" alt="VS2026Setup" src="https://github.com/user-attachments/assets/4f097ebd-a4dd-4bf8-ae3a-df6624b2c330" />
+<img width="934" height="480" alt="VS2026Setup" src="https://github.com/user-attachments/assets/4f097ebd-a4dd-4bf8-ae3a-df6624b2c330" />
 
 <br>
 </details>
