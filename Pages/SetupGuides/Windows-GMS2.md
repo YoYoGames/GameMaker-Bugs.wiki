@@ -24,7 +24,7 @@ Visual Studio 2022 is intended, but [the free 2026 Community Edition](https://vi
 
 Other than values shown in the image below, the install instructions for 2026 are the same as said on the rest of this page, so we only refer to the newer versions elsewhere in this guide.
 
-<img width="934" height="566" alt="VS2026Setup" src="https://github.com/user-attachments/assets/4f097ebd-a4dd-4bf8-ae3a-df6624b2c330" />
+<img width="934" height="516" alt="VS2026Setup" src="https://github.com/user-attachments/assets/4f097ebd-a4dd-4bf8-ae3a-df6624b2c330" />
 
 <br>
 </details>
@@ -52,7 +52,7 @@ Your install choices need to include everything shown in the image below (which 
 
 **Win 10 users:** As shown in the image, Visual Studio always picks a Win 11 SDK version - keep this ticked, do not deselect it and choose an old Win 10 SDK!
 
-<img width="934" height="566" alt="VS2022Setup" src="https://github.com/user-attachments/assets/c73c2d0e-3208-4879-8426-e0d7373fb811" />
+<img width="934" height="516" alt="VS2022Setup" src="https://github.com/user-attachments/assets/c73c2d0e-3208-4879-8426-e0d7373fb811" />
 
 <br>
 <hr>
