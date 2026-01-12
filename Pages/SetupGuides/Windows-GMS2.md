@@ -24,7 +24,7 @@ Visual Studio 2022 is intended, but [the free 2026 Community Edition](https://vi
 
 Other than values shown in the image below, the install instructions for 2026 are the same as said on the rest of this page, so we only refer to the newer versions elsewhere in this guide.
 
-<img width="934" height="516" alt="VS2026Setup" src="https://github.com/user-attachments/assets/b0fcddaa-e6b9-41df-950e-429023898168" />
+<img width="934" height="566" alt="VS2026Setup" src="https://github.com/user-attachments/assets/4f097ebd-a4dd-4bf8-ae3a-df6624b2c330" />
 
 <br>
 </details>
@@ -36,7 +36,7 @@ Note that this version of GameMaker does still support VS 2019 also, so if you h
 
 Other than values shown in the image below, the install instructions for 2019 are the same as said on the rest of this page, so we only refer to the newer versions elsewhere in this guide.
 
-<img width="934" height="516" alt="VS2019Setup" src="https://github.com/user-attachments/assets/a4cae29b-d591-4f75-bebc-e7dbcbb96cc8" />
+<img width="934" height="566" alt="VS2019Setup" src="https://github.com/user-attachments/assets/a4cae29b-d591-4f75-bebc-e7dbcbb96cc8" />
 
 Also, be aware we never saw any such issue ourselves, but a user reported that the `Just-In-Time Debugger` and the `C++ Profiling Tools` that VS will suggest by default caused VS2019 builds to fail for them in old versions of GameMaker. If you see build errors when using VS2019 and a reboot does not fix, then please uninstall those optional components and try again.
 
@@ -52,7 +52,7 @@ Your install choices need to include everything shown in the image below (which 
 
 **Win 10 users:** As shown in the image, Visual Studio always picks a Win 11 SDK version - keep this ticked, do not deselect it and choose an old Win 10 SDK!
 
-<img width="927" height="566" alt="VS2022Setup" src="https://github.com/user-attachments/assets/c73c2d0e-3208-4879-8426-e0d7373fb811" />
+<img width="934" height="566" alt="VS2022Setup" src="https://github.com/user-attachments/assets/c73c2d0e-3208-4879-8426-e0d7373fb811" />
 
 <br>
 <hr>
@@ -74,7 +74,7 @@ When you now return to GameMaker, you need to set your values in `File > Prefere
 
 | Preference | What You Set It To |
 | ---------- | ------------------ |
-| Visual Studio Location | C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\VsDevCmd.bat <br><br> VS 2026 users, you need to change that "2022" to be "18". VS 2019 users, you need to change "2022" to be "2019" |
+| Visual Studio Location | C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\VsDevCmd.bat <br><br> * VS 2026 users, you need to change that "2022" to be "18" <br> * VS 2019 users, you need to change "2022" to be "2019" |
 
 Note that in the table above, we assumed you have installed Visual Studio Community to its default location - if you chose a custom path, or if you're using Professional rather than Community, then you will of course need to ensure you modify this path point to your install correctly.
 
