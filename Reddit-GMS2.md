@@ -12,7 +12,7 @@ Follow the [Devvit documentation](https://developers.reddit.com/docs/quickstart)
 
 <img width="579" height="457" alt="reddit_setup" src="https://github.com/user-attachments/assets/2b70db87-53bc-41c2-9c1a-16a1fcc45fbd" />
 
-You can also follow these alternative steps:
+You can also follow these steps to create your first Reddit project:
 
 1. In your terminal, run `npx devvit init`
 2. This will prompt you to press Enter to open Devvit in your browser
