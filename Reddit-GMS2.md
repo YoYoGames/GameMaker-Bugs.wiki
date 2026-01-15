@@ -118,7 +118,13 @@ This will submit your uploaded game for Reddit’s review process.
     └── setup-gamemaker-devvit.sh   # Linux/macOS automation script
 
 ## Adding Game Features
-### Backend APIs
+### Communicate between GameMaker and Reddit
+GameMaker games communicate with Reddit through HTTP requests. The default template includes working examples of this data exchange:
+
+* GameMaker client code: [reddit_demo_server_api.gml](https://github.com/YoYoGames/GM-RedditDemo/blob/main/source/Reddit_gml/scripts/reddit_demo_server_api/reddit_demo_server_api.gml) — Shows how to send requests from GameMaker to retrieve user data, save scores, and interact with Reddit features.
+* Devvit server code: [src/server/index.ts](https://github.com/reddit/devvit-template-gamemaker/blob/main/src/server/index.ts) — Handles incoming requests from GameMaker, accesses Reddit APIs, and stores data in Redis.
+
+### Server code examples
 Add game-specific endpoints in src/server/index.ts:
 
 ```typescript
