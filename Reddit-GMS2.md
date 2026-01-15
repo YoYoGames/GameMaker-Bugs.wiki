@@ -64,7 +64,9 @@ Opening this link will allow you to test the sample GameMaker project that Devvi
 
 <img width="707" height="687" alt="test_project" src="https://github.com/user-attachments/assets/5f900a57-b368-48ba-b6e5-2fb547a197b0" />
 
-This command should keep running as long as you are in development. When you want to finish a development session, use CTRL+C to stop the Devvit project.
+You can use this test tool to test your game in the different aspect ratios supported by Reddit. To add support for multiple aspect ratios in your game, [read this tutorial](https://gamemaker.io/en/tutorials/resolution-scaling-mobile).
+
+This `npm run dev` command should keep running as long as you are in development. When you want to finish a development session, use CTRL+C to stop the Devvit project.
 
 ### GameMaker
 
