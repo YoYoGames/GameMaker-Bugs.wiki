@@ -38,6 +38,7 @@ It should look something like this by the end:
 1. Enter any desired name in ‘Game Name’
 2. Set the ‘Devvit Project Id’ to the name of your app on Devvit
 3. Set the ‘Devvit Project Path’ to the local project directory created in the previous section
+4. Click 'Apply' or 'OK' to save your changes.
 
 ## Running The Game
 
@@ -83,6 +84,13 @@ This will compile your game and place the files in the Devvit project directory.
 
 > NOTE: If the Devvit program does not pick up your changes, use CTRL+C to stop it and run `npm run dev` again.
 
+## Development Tips
+
+* **Keep `npm run dev` running**: Don't stop the development server between builds. It's designed to run continuously.
+* **Build time**: The first build may take longer; subsequent builds are typically faster.
+* **File watching**: Devvit monitors the project directory, so any file changes trigger an upload.
+* **Browser cache**: If changes don't appear, try a hard refresh (Ctrl+Shift+R or Cmd+Shift+R).
+
 ## Publishing The Game
 
 See [Devvit documentation](https://developers.reddit.com/docs/guides/launch/launch-guide) on publishing a game.
@@ -94,3 +102,72 @@ This command uploads your game however it doesn’t make it public. When you are
     npm run launch
 
 This will submit your uploaded game for Reddit’s review process.
+
+## Devvit Project Structure
+
+    your-project/
+    ├── src/
+    │   ├── client/           # Frontend (GameMaker integration)
+    │   │   ├── index.html    # Game canvas and loading UI
+    │   │   ├── main.ts       # GameMaker runtime integration
+    │   │   ├── style.css     # Game styling
+    │   │   └── public/       # Static assets + GameMaker files
+    │   ├── server/           # Backend (Devvit APIs)
+    │   └── shared/           # Shared types
+    ├── setup-gamemaker-devvit.bat  # Windows automation script
+    └── setup-gamemaker-devvit.sh   # Linux/macOS automation script
+
+## Adding Game Features
+### Backend APIs
+Add game-specific endpoints in src/server/index.ts:
+
+```typescript
+// Example: Save player score
+router.post("/api/save-score", async (req, res) => {
+  const { score } = req.body;
+  // Save to Redis, database, etc.
+  res.json({ success: true });
+});
+```
+### Type Definitions
+Add API types in src/shared/types/api.ts:
+```typescript
+export type SaveScoreRequest = {
+  score: number;
+  level: number;
+};
+```
+
+## Troubleshooting
+### npm run dev doesn't detect changes
+Solution:
+
+* Verify the Devvit Project Path in GameMaker is correct
+* Ensure files are being copied to the correct directory (`src/client/public/`)
+* Check terminal for any error messages
+* Try stopping `npm run dev` (Ctrl+C) and starting it again
+### GameMaker build fails
+Solution:
+
+* Verify you have WebAssembly export enabled
+* Check that the Reddit platform is properly configured
+* Ensure the Devvit Project Path exists and is writable
+### Game doesn't appear on Reddit
+Solution:
+
+* Confirm `npm run dev` completed the upload successfully
+* Check the terminal for any error messages
+* Try a hard refresh in your browser (Ctrl+Shift+R or Cmd+Shift+R)
+* Verify you're logged in to the correct Reddit account
+### Files are in the wrong location
+Solution:
+
+* GameMaker should copy files to `src/client/public/` in your Devvit project
+* Verify the Devvit Project Path setting in GameMaker Game Options
+* Check folder permissions
+### Node.js version issues
+Solution:
+
+* Devvit requires Node.js 22+
+* Run `node --version` to check your version
+* Update Node.js if necessary: [Download latest version](https://nodejs.org/)
