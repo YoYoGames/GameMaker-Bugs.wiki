@@ -56,7 +56,13 @@ You should eventually see:
 
 This will then give you a link that you can keep open in your browser to test your game and refresh to receive updates from GameMaker.
 
+<img width="714" height="169" alt="image" src="https://github.com/user-attachments/assets/734211fe-64f3-41eb-a98c-778f533a1326" />
+
 > NOTE: If this fails with an error, go to Reddit and accept the admin request for the new subreddit created for your game, then run `npm run dev` again.
+
+Opening this link will allow you to test the sample GameMaker project that Devvit provides:
+
+<img width="707" height="687" alt="test_project" src="https://github.com/user-attachments/assets/5f900a57-b368-48ba-b6e5-2fb547a197b0" />
 
 This command should keep running as long as you are in development. When you want to finish a development session, use CTRL+C to stop the Devvit project.
 
