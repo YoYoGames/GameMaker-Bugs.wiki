@@ -145,7 +145,7 @@ export type SaveScoreRequest = {
 ```
 
 ## Troubleshooting
-### npm run dev doesn't detect changes
+### `npm run dev` doesn't detect changes
 Solution:
 
 * Verify the Devvit Project Path in GameMaker is correct
