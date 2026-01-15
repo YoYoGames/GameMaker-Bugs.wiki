@@ -6,13 +6,13 @@ This guide shows you how to set up the Reddit target export, which is available 
 2. Node.js 22+ ([install here](https://nodejs.org/en))
 3. Reddit Developer account ([sign up here](https://developers.reddit.com/))
 
-## Setting Up Reddit
+## Creating A Devvit Project
 
 Follow the [Devvit documentation](https://developers.reddit.com/docs/quickstart) to set up your Devvit project. When creating a project, select 'Game Engines' and choose the ‘GameMaker’ template.
 
 <img width="579" height="457" alt="reddit_setup" src="https://github.com/user-attachments/assets/2b70db87-53bc-41c2-9c1a-16a1fcc45fbd" />
 
-You can also follow these steps to create your first Reddit project:
+This is the process I followed for creating a Devvit project:
 
 1. In your terminal, run `npx devvit init`
 2. This will prompt you to press Enter to open Devvit in your browser
