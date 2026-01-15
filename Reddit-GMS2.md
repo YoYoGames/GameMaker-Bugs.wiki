@@ -80,6 +80,8 @@ Click on the Run button or press F5 to start compilation:
 
 This will compile your game and place the files in the Devvit project directory. Devvit will pick up the change and upload it to the link it gave before. You can now reload the page and play the game in your browser.
 
+> NOTE: If the Devvit program does not pick up your changes, use CTRL+C to stop it and run `npm run dev` again.
+
 ## Publishing The Game
 
 See [Devvit documentation](https://developers.reddit.com/docs/guides/launch/launch-guide) on publishing a game.
