@@ -32,11 +32,12 @@ It should look something like this by the end:
 
 1. Open your GameMaker project
 2. Go to your Game Options and open the Reddit section
-3. Set the ‘Devvit Project Path’ to the local project directory created in the previous section
-4. Set the ‘Devvit Project Id’ to the name of your app on Devvit
-5. Enter any desired name in ‘Game Name’
 
 <img width="801" height="262" alt="reddit_options" src="https://github.com/user-attachments/assets/948cebe6-f90e-4b6e-8c60-90507fc0fd3c" />
+
+1. Enter any desired name in ‘Game Name’
+2. Set the ‘Devvit Project Id’ to the name of your app on Devvit
+3. Set the ‘Devvit Project Path’ to the local project directory created in the previous section
 
 ## Running The Game
 
