@@ -10,7 +10,7 @@ This guide shows you how to set up the Reddit target export, which is available 
 
 Follow the [Devvit documentation](https://developers.reddit.com/docs/quickstart) to set up your Devvit project. When creating a project, select 'Game Engines' and choose the ‘GameMaker’ template.
 
-<img width="579" height="535" alt="image" src="https://github.com/user-attachments/assets/0cd15e81-35c2-43c3-85b2-f1f5483e90e4" />
+<img width="579" height="457" alt="reddit_setup" src="https://github.com/user-attachments/assets/2b70db87-53bc-41c2-9c1a-16a1fcc45fbd" />
 
 You can also follow these alternative steps:
 
