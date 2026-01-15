@@ -16,8 +16,11 @@ You can also follow these steps to create your first Reddit project:
 
 1. In your terminal, run `npx devvit init`
 2. This will prompt you to press Enter to open Devvit in your browser
-3. Choose the ‘GameMaker’ template and give your project a name
-4. The terminal will now notify you that your project directory has been created locally; take note of this directory
+3. Choose the ‘GameMaker’ template and give your project a name; accept the account request for Devvit
+4. Close the tab and go back to the terminal
+5. It will eventually notify you that your project directory has been created locally; take note of this directory
+
+> NOTE: Take note of the directory where the terminal is operating; the newly created project folder will be in that directory.
 
 It should look something like this by the end:
 
@@ -47,7 +50,13 @@ Then run it:
 
     npm run dev
 
-This will give you a link that you can keep open in your browser to test your game and refresh to receive updates from GameMaker.
+You should eventually see:
+
+> We'll create a default playtest subreddit for your app! (or a similar message)
+
+This will then give you a link that you can keep open in your browser to test your game and refresh to receive updates from GameMaker.
+
+> NOTE: If this fails with an error, go to Reddit and accept the admin request for the new subreddit created for your game, then run `npm run dev` again.
 
 This command should keep running as long as you are in development. When you want to finish a development session, use CTRL+C to stop the Devvit project.
 
