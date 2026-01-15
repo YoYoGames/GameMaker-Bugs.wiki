@@ -155,8 +155,8 @@ Solution:
 ### GameMaker build fails
 Solution:
 
-* Verify you have WebAssembly export enabled
-* Check that the Reddit platform is properly configured
+* Verify you have the Reddit target selected
+* Check that the Reddit target is properly configured
 * Ensure the Devvit Project Path exists and is writable
 ### Game doesn't appear on Reddit
 Solution:
@@ -164,7 +164,7 @@ Solution:
 * Confirm `npm run dev` completed the upload successfully
 * Check the terminal for any error messages
 * Try a hard refresh in your browser (Ctrl+Shift+R or Cmd+Shift+R)
-* Verify you're logged in to the correct Reddit account
+* Verify you're logged in to the correct Reddit account and accepted the admin invite for the game's subreddit
 ### Files are in the wrong location
 Solution:
 
