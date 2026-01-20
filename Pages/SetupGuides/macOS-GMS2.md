@@ -189,7 +189,7 @@ Once it has been notarized, you can then upload it to Steam in the usual way. Fo
 ### Mac App Store Testing and General Distribution
 Regardless of whether you want to build a test app or a final executable, the first thing you will have to do is build your Archive file. If you want to build an archive for the Mac App Store, then you will need to check the box in the Game Options to enable this, as well as select the appropriate permissions:
 
-<img width="840" height="463" alt="image" src="https://github.com/user-attachments/assets/0921a34e-f54e-40de-a519-ba3d4553c613" />
+<img src="https://github.com/user-attachments/assets/0921a34e-f54e-40de-a519-ba3d4553c613" />
 
 If the project is for testing or for distribution outside of the Mac App Store, then you should leave this unchecked.
 
@@ -210,7 +210,7 @@ You can find more information about uploading builds to the App Store from the f
 ### YYC Builds
 When you build using YYC, Xcode will automatically codesign your app and assign it an Xcode managed provisioning profile:
 
-<img width="1238" height="814" alt="image" src="https://github.com/user-attachments/assets/69ff78db-4af5-4c49-b57d-64d18b26cf4f" />
+<img src="https://github.com/user-attachments/assets/69ff78db-4af5-4c49-b57d-64d18b26cf4f" />
 
 *NOTE:* You are still able to manage certificates on your Apple Dev panel (which may be preferable if you're part of a team and don't want to keep revoking each other's certs), but for most things it's safe to just let Xcode manage signing.
 
@@ -220,7 +220,7 @@ When the archive has been built, the Archive Organiser will open (this can also 
 
 Here you can choose the Distribute App option, at which point you will be prompted to choose a Distribution Method:
 
-<img width="1112" height="705" alt="image" src="https://github.com/user-attachments/assets/becdf763-3317-452a-b642-a79e0fcfc921" />
+<img src="https://github.com/user-attachments/assets/becdf763-3317-452a-b642-a79e0fcfc921" />
 
 * For apps you want to distribute through the App Store, select the Mac App Store option.
 * For apps that you want to distribute outside of the App Store, you need to select the option Developer ID (see [here](https://developer.apple.com/library/content/documentation/IDEs/Conceptual/AppDistributionGuide/DistributingApplicationsOutside/DistributingApplicationsOutside.html) for more information).
@@ -230,6 +230,6 @@ After selecting one of the above you will be presented with the option to either
 
 Finally, you will be shown a window with a summary of the package being created:
 
-<img width="1112" height="705" alt="image" src="https://github.com/user-attachments/assets/ad9a3f59-94f3-4ec6-b06f-4ee87eb3c04a" />
+<img src="https://github.com/user-attachments/assets/ad9a3f59-94f3-4ec6-b06f-4ee87eb3c04a" />
 
 You can now click on Upload / Export option to create the final executable package for your project. When finished your project is ready to submit for publishing.
