@@ -170,6 +170,66 @@ Be aware that running the debugger may require some extra permissions from the O
 
 ## Creating Your Store Packages
 
-Once you have finished testing and are happy with the project, then you'll want to look at creating a final executable package and publishing it to a store. This process is explained in the following Helpdesk article:
+When it comes time to create your final executable package for your macOS project, you will first need to make sure that the Game Options are correct before continuing. The most important things to do are to make sure that you have an appropriate App ID in the Game Options (although all the details for the different tabs should be filled out too), and you'll then need to decide what kind of executable package you want to build:
 
-[Compiling Your macOS App](https://gamemaker.zendesk.com/hc/en-us/articles/115001624727)
+* For Steam
+* For the Mac App Store
+* For general distribution
+* For testing
+
+We'll now explain the process for each of these different options.
+
+### Steam
+For Steam support, see the [Steamworks extension](https://github.com/YoYoGames/GMEXT-Steamworks) and [its set-up guide](https://github.com/YoYoGames/GMEXT-Steamworks/wiki/guides).
+
+Once the .zip has been created, it will need to be “notarized” via Apple’s servers before you will be able to test this application or send it off to Steam. For more information on this process see: [macOS : Notarising Your Apps](https://gamemaker.zendesk.com/hc/en-us/articles/360002425218) 
+
+Once it has been notarized, you can then upload it to Steam in the usual way. For more information see: [Uploading to Steam](https://partner.steamgames.com/doc/sdk/uploading) 
+
+### Mac App Store Testing and General Distribution
+Regardless of whether you want to build a test app or a final executable, the first thing you will have to do is build your Archive file. If you want to build an archive for the Mac App Store, then you will need to check the box in the Game Options to enable this, as well as select the appropriate permissions:
+
+<img width="840" height="463" alt="image" src="https://github.com/user-attachments/assets/0921a34e-f54e-40de-a519-ba3d4553c613" />
+
+If the project is for testing or for distribution outside of the Mac App Store, then you should leave this unchecked.
+
+_*IMPORTANT!* Projects that are built for the Mac App Store will only use the gamepad API if the connected controller is an official Apple "Steel" series controller, so make sure your projects for the App Store can work with keyboard/mouse only as well as controller._
+
+Now you need to build the archive file by clicking the Create Executable button in the IDE. You can choose to build your file as a .dmg installer or just as the game application wrapped up inside a .zip. You will then be prompted to choose a save location on your PC or Mac for the created files and then the build will commence. When finished, one of two things will happen:
+
+* If you have built using the VM then you will now have your final executable for Mac, ready for distribution or uploading to the store. The VM does not open Xcode and will automatically sign your app for you, and you can then upload it to the app store using Apple’s [Upload tools](https://help.apple.com/app-store-connect/#/devb1c185036) or distribute it how you choose.
+* If you are building using the YYC, then your app project will be pushed to Xcode and you should follow the next set of instructions below.
+
+If you are building for the Mac App Store, then before you go any further you need to make sure that you have created an App Listing on the store. You can find information on how to do this from the following Apple Developer page: [Add An App To Your Account](https://help.apple.com/app-store-connect/#/dev2cd126805) Once you have this set up and awaiting submission then you can continue with the build process.
+
+### VM Builds
+Once you've created your executable, you can upload your build to the App Store using one of Apple’s [Upload tools](https://help.apple.com/app-store-connect/#/dev82a6a9d79). 
+
+You can find more information about uploading builds to the App Store from the following Apple Developers Page: [Uploading builds overview](https://help.apple.com/app-store-connect/#/dev82a6a9d79). 
+
+### YYC Builds
+When you build using YYC, Xcode will automatically codesign your app and assign it an Xcode managed provisioning profile:
+
+<img width="1238" height="814" alt="image" src="https://github.com/user-attachments/assets/69ff78db-4af5-4c49-b57d-64d18b26cf4f" />
+
+*NOTE:* You are still able to manage certificates on your Apple Dev panel (which may be preferable if you're part of a team and don't want to keep revoking each other's certs), but for most things it's safe to just let Xcode manage signing.
+
+You now need to build it and archive it in Xcode. This is done by going to the Xcode menu and selecting Product > Archive.
+
+When the archive has been built, the Archive Organiser will open (this can also be opened by going to Windows > Organiser) and you can see your built app there.
+
+Here you can choose the Distribute App option, at which point you will be prompted to choose a Distribution Method:
+
+<img width="1112" height="705" alt="image" src="https://github.com/user-attachments/assets/becdf763-3317-452a-b642-a79e0fcfc921" />
+
+* For apps you want to distribute through the App Store, select the Mac App Store option.
+* For apps that you want to distribute outside of the App Store, you need to select the option Developer ID (see [here](https://developer.apple.com/library/content/documentation/IDEs/Conceptual/AppDistributionGuide/DistributingApplicationsOutside/DistributingApplicationsOutside.html) for more information).
+* For apps that you want to test on registered devices, you need to select the option Development (see [here ](https://developer.apple.com/library/content/documentation/IDEs/Conceptual/AppDistributionGuide/BetaTestingYourMacApp/BetaTestingYourMacApp.html)for more information).
+
+After selecting one of the above you will be presented with the option to either Upload or Export. What you choose will depend on what you want to do - upload to the store or export for manual distribution. After selecting one of these options you will have to choose the developer ID to sign the app with (we recommend that you use the Automatic option).
+
+Finally, you will be shown a window with a summary of the package being created:
+
+<img width="1112" height="705" alt="image" src="https://github.com/user-attachments/assets/ad9a3f59-94f3-4ec6-b06f-4ee87eb3c04a" />
+
+You can now click on Upload / Export option to create the final executable package for your project. When finished your project is ready to submit for publishing.
