@@ -117,6 +117,8 @@ Note that YYC _runs_ do not support GameMaker's debugger - if you try to debug w
 
 Be aware that running the debugger may require some extra permissions from the OS in terms of allowing firewall access, etc.
 
+For info on how to debug YYC builds using Visual Studio rather than GameMaker's own debugger [see this guide](https://help.gamemaker.io/hc/en-us/articles/21137988499741-Debugging-YYC-Builds-with-Visual-Studio).
+
 <br>
 <hr>
 
@@ -132,22 +134,12 @@ You will then be prompted to select from one of two options presented (this choi
 
 We recommend that you use the "Package as Installer" option for general distribution. This ensures that all the files that your project requires are installed along with the project and that Windows treats the game as a proper installed application - so your player will get shortcuts and the game will appear in the control panel to uninstall later, etc...
 
-The other option, "Package as Zip" will create a compressed ZIP file which the user then has to extract on their computer to run. It will be a standalone executable and no shortcuts are made. Note that if you want to publish games on Steam then you must make a zip package - if you send Steam an installer executable, then the game will fail to work for players. Depending on how you have configured your project in Steamworks, you then either upload the zip itself or (more commonly/historically) you extract the zip temporarily and then upload the loose files and folders to maintain the file structure. For more information on Steam, please see:
+The other option, "Package as Zip" will create a compressed ZIP file which the user then has to extract on their computer to run. It will be a standalone executable and no shortcuts are made.
 
-* [Windows, macOS, Ubuntu: Steam - Setting Up Steamworks](https://gamemaker.zendesk.com/hc/en-us/articles/360007091991)
-* Please note, the Remote Worker can only be found if you are using GameMaker 2.3.7 (Dec 2021) or older. The Remote Worker is no longer supported as of January 2022 and has already been removed from GameMaker in January Betas, so this information should be treated as legacy.
+Once you have selected the package type, you will need to select a save location on your computer and your project will then be built and packaged ready to distribute. When the compilation has finished, GameMaker will open the file explorer at the created installer/zip file's location.
 
-Once you have selected the package type, you will need to select a save location on your computer and your project will then be built and packaged ready to distribute. When the compilation has finished, GameMaker will open the file explorer at the created installer/zip file's location. Note that when using the Mac IDE, this process is the same except that the remote worker will build the project for you and then return the installer/zip file to the location on the local Mac which you specified for saving to.
+<br>
 
-### How Do I Enable 64-bit Support in Older GM Versions?
+### Steam Distribution Notes
 
-_As of 2022.8.0, GameMaker only makes 64bit game packages, so you won't see these options in current GM versions._
-
-In old GameMaker releases, starting with GMS 2.3.1, you could toggle building a 32bit or 64bit package in Game Options > Windows as you can see here:
-
-<img width="816" height="657" alt="image" src="https://github.com/user-attachments/assets/2494b880-0390-4194-a740-c93e1726fc62" />
-
-Nothing about this Option changes whether you require Visual Studio or not.
-
-
-Related: For debugging YYC builds, [see this guide](https://help.gamemaker.io/hc/en-us/articles/21137988499741-Debugging-YYC-Builds-with-Visual-Studio).
+If you want to publish games on Steam then you must make a zip package. Depending on how you have configured your application depot settings on Steamworks, you then either upload the zip file or (more typically for older/existing apps) you extract the zip temporarily and then upload the loose files and folders to maintain the file structure. For more information on Steam, please see [Setting Up Steamworks](https://gamemaker.zendesk.com/hc/en-us/articles/360007091991) on our Helpodesk.
