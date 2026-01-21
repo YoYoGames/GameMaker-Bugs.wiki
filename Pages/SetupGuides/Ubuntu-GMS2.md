@@ -162,15 +162,13 @@ Be aware that running the debugger may require some extra permissions from the O
 
 ## Creating Your Store Packages
 
-**Note that to compile a final excutable for this target platform you MUST have an Ubuntu (Linux) machine for GameMaker Studio 2 to connect to.**
-
-Once you have finished your game project and have tested it to make sure that it all works as it should, you will likely want to distribute it as an executable package. To create this package for distribution is a case of simply hitting the Create Executable button at the top of the IDE and then give a save location and name for the package to be created (this saved package is simply a backup to be saved on your local machine, as GameMaker Studio 2 will also push the final executable to the Ubuntu machine):
+Once you have finished your game project and have tested it to make sure that it all works as it should, you will likely want to distribute it as an executable package. To create this package for distribution is a case of simply hitting the Create Executable button at the top of the IDE and then give a save location and name for the package to be created:
 
 <img width="602" height="123" alt="image" src="https://github.com/user-attachments/assets/a10acb91-2be8-4ee3-ad2b-271309b6703e" />
 
 The Ubuntu target will create a ZIP file that contains the main executable and a folder with the required assets in it.
 
-*IMPORTANT! It is worth noting that - as of GMS 2.3.1 - you can connect Linux devices with 32bit ARM processors and also compile/test games on those devices as long as they are correctly setup as per [this guide](https://gamemaker.zendesk.com/hc/en-us/articles/235186168). GameMaker will detect what kind of processor the device is using (ARM or x64) and create the required executable automatically.*
+*IMPORTANT! GameMaker will detect what kind of processor the device is using (ARM or x64) and create the required executable automatically.*
 
 You can find this ZIP file on your Ubuntu machine from the file explorer, in `Home > GameMakerStudio2 > [AppName]`:
 
@@ -184,12 +182,15 @@ It's important to note that the executable will use the standard Ubuntu EXE icon
 
 [How To Create Desktop Launchers](https://linuxconfig.org/how-to-create-desktop-shortcut-launcher-on-ubuntu-18-04-bionic-beaver-linux)
 
-### Playing The Game
+<br>
+<hr>
+
+## Playing Games
+
 It is important to note that - depending on the version of Ubuntu that the user has - additional dependencies may need to be installed to permit them to play the game and this should be mentioned when distributing your compiled projects. The dependencies are:
 
 ```
 libcurl4
 libopenal1
 ```
-
-Users should install these packages on their machine otherwise the games won't run. Note that it is possible to create *.sh scripts to automate this process and include that with your final package.
+Users should install these packages on their machine otherwise the games won't run. Note that it is possible to create *.sh scripts for you to automate this process for your players and include that script with your final package.
