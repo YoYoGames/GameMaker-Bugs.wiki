@@ -15,7 +15,7 @@ See the page for your chosen GameMaker release in the sidebar. Use the notes doc
 <br>
 
 > [!NOTE]
-> For releases before 2024.13 you will need to use the original versions of these guides [on the Helpdesk site](https://gamemaker.zendesk.com/hc/en-us/articles/227860547).
+> For releases before 2024.13 you will need to use the original versions of these guides [on the Helpdesk site](https://gamemaker.io/en/help/articles/gamemaker-s-required-sdks).
 
 <br>
 
@@ -29,14 +29,15 @@ You can also see the various setup guides listed in the sidebar; however, rather
 
 ## Console Setup Guides
 
-Consoles are not documented on this public wiki, due to confidentiality. Instead, you can find their wiki in the console's own private repo. Please note you will only be able to open the following links if you have been approved for the specific platform.
+Consoles are not documented on this public wiki, due to confidentiality. Instead, you can find their wiki in each console's own private repo. Please note you will only be able to open the following links if you have already been approved for that specific platform.
 
 * [Microsoft Xbox One/Series](https://github.com/GameMakerEnterprise/GMS2-Runner-Xbox/wiki/)
 * [Nintendo Switch](https://github.com/GameMakerEnterprise/GMS2-Runner-Switch/wiki/)
+* [Nintendo Switch 2](https://github.com/GameMakerEnterprise/GMS2-Runner-Switch2/wiki/)
 * [Sony PlayStation 4](https://github.com/GameMakerEnterprise/GMS2-Runner-PS4/wiki/)
 * [Sony PlayStation 5](https://github.com/GameMakerEnterprise/GMS2-Runner-PS5/wiki/)
 
-To unlock access to a console (and Microsoft/Nintendo/Sony can prove you're a licensed developer on that console!), please follow our [Helpdesk article on the application process for console access](https://gamemaker.zendesk.com/hc/en-us/articles/115000414352).
+To unlock access to a console (and Microsoft/Nintendo/Sony can prove you're a licensed developer on that console!), please follow our [Helpdesk article on the application process for console access](https://gamemaker.io/en/help/articles/application-process-for-console-access).
 
 <br>
 
