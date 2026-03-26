@@ -60,12 +60,16 @@ where you replace <packagename> with each of the following (individually) and ru
 
 <br>
 
-### Disable Ubuntu 24 Security Restrictions If Using The Ubuntu IDE
+### Disable Ubuntu 24 Security Restrictions If Using Older Versions Of The Ubuntu IDE
+
+If you are using 2024.1400.3 or older you might need to perform this section. Generally, we would say to continue with the rest of this guide first and see if you can build projects okay on your machine - and if you can't, then return here and follow this section and confirm this fixes your setup.
 
 > [!CAUTION]
 > This is removing a security restriction which is part of Ubuntu 24, so you do this at your own risk.
 
-A security restriction introduced in an update causes projects to not build from the Ubuntu IDE. This restriction can be disabled system-wide with the following command:
+A security restriction introduced in an update of the Ubuntu 24 OS causes projects to not build on some people's machines if they're using versions of the Ubuntu IDE before a matching change was made in 2024.1400.4 beta releases.
+
+This restriction can be disabled system-wide with the following command:
 
 `sudo sysctl kernel.apparmor_restrict_unprivileged_userns=0`
 
@@ -77,7 +81,7 @@ To make the change persistent, edit the file `/etc/sysctl.conf` and add a new li
 
 ### Install The Tools For Building AppImage Packages
 
-GameMaker also requires you to install the Steam Runtime, linuxdeploy and AppImage tools in order to run or build for Ubuntu.
+GameMaker also requires you to install the Steam Runtime, `linuxdeploy` and `AppImage` tools in order to run or build for Ubuntu.
 
 > [!IMPORTANT]
 > Be aware that at the time of writing these tools were not yet available for ARM architectures and accordingly creating an AppImage is not possible on Linux ARM targets - you should change your "Create Exe" type back to the .zip option GM has always offered.
