@@ -1,8 +1,6 @@
 Welcome to the GameMaker wiki!
 
-This wiki holds essential information about which tools/SDK versions each GameMaker release requires you to have installed, plus the setup guides for all non-console targets (for more on consoles, see the bottom of this page).
-
-GameMaker's release notes link you here so that you can confirm you're using the correct tools and values for _that_ version of GameMaker before you get started using it.
+This wiki holds essential information about which tools/SDK versions each GameMaker release requires you to have installed, plus the setup guides for all non-console targets (for consoles, see further down this page). GameMaker's release notes link you here so that you can confirm you're using the correct tools and values for _that_ version of GameMaker before you get started using it.
 
 This wiki also contains comprehensive information on how and when to send us a bug report if you do find that something is wrong (and clarifies when we _don't_ need you to report something). 
 
@@ -10,7 +8,9 @@ This wiki also contains comprehensive information on how and when to send us a b
 
 ## Required SDKs
 
-See the page for your chosen GameMaker release in the sidebar. Use the notes documented there and follow the links to the specific versions of the various setup guides as required by _that_ GameMaker version, to ensure your GameMaker installation is always working properly.
+Find the link for your chosen GameMaker release in the sidebar and use the information documented on that page to help you set up.
+
+On each page you will find the links to all setup guides _with the correct information for that GameMaker version_, so you can ensure your GameMaker installation will always work properly.
 
 <br>
 
@@ -21,15 +21,9 @@ See the page for your chosen GameMaker release in the sidebar. Use the notes doc
 
 ## Platform Setup Guides
 
-You can also see the various setup guides listed in the sidebar; however, rather than using the sidebar to access them, we strongly recommend always using the links found in the specific Required SDKs page for your chosen GameMaker version.
+Yes, the setup guides are listed in the sidebar also; however, rather than using the sidebar to access them, **always** use the links found on the Required SDKs page for your chosen GameMaker version. (If you access the guides directly, then this will always be the latest content and so may give you information that is not suitable for an older GameMaker release.)
 
-(If you access the guides directly, then this will always be the latest content and so may give you information that is not suitable for your chosen older GameMaker release.)
-
-<br>
-
-## Console Setup Guides
-
-Consoles are not documented on this public wiki, due to confidentiality. Instead, you can find their wiki in each console's own private repo. Please note you will only be able to open the following links if you have already been approved for that specific platform.
+Consoles are not documented on this public wiki, due to confidentiality, but you can find each console's own private wiki using the links below (which will only work for you if you have already been approved for that specific console).
 
 * [Microsoft Xbox One/Series](https://github.com/GameMakerEnterprise/GMS2-Runner-Xbox/wiki/)
 * [Nintendo Switch](https://github.com/GameMakerEnterprise/GMS2-Runner-Switch/wiki/)
