@@ -15,7 +15,7 @@ See the page for your chosen GameMaker release in the sidebar. Use the notes doc
 <br>
 
 > [!NOTE]
-> For releases before 2024.13 you will need to use the original versions of these guides [on the Helpdesk site](https://gamemaker.io/en/help/articles/gamemaker-s-required-sdks).
+> For all GameMaker releases before 2024.13 you will need to use the old versions of these guides [on the Helpdesk site](https://gamemaker.io/en/help/articles/gamemaker-s-required-sdks).
 
 <br>
 
