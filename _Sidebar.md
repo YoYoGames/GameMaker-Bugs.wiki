@@ -21,6 +21,7 @@
 * **[HTML5 (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/HTML5-GMS2)**
 * **[iOS (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/iOS-GMS2)**
 * **[macOS (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/MacOS-GMS2)**
+* **[Reddit (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Reddit-GMS2)**
 * **[tvOS (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/tvOS-GMS2)**
 * **[Ubuntu (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Ubuntu-GMS2)**
 * **[Windows (GMS2)](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Windows-GMS2)**
