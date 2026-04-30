@@ -23,7 +23,7 @@ See the page for your chosen GameMaker release in the sidebar. Use the notes doc
 
 You can also see the various setup guides listed in the sidebar; however, rather than using the sidebar to access them, we strongly recommend always using the links found in the specific Required SDKs page for your chosen GameMaker version.
 
-(If you access the guides directly, then this will always be the latest content and so may give you information that is not suitable for your older GameMaker release.)
+(If you access the guides directly, then this will always be the latest content and so may give you information that is not suitable for your chosen older GameMaker release.)
 
 <br>
 
