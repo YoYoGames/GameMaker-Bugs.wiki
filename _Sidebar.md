@@ -10,7 +10,7 @@
 
 ## Required SDKs
 
-* **[2026.0.0](https://github.com/YoYoGames/GameMaker-Bugs/wiki/2026.0.0)**
+* **[2026.0](https://github.com/YoYoGames/GameMaker-Bugs/wiki/2026.0)**
 * **[2024.14](https://github.com/YoYoGames/GameMaker-Bugs/wiki/2024.14)**
 * **[2024.13](https://github.com/YoYoGames/GameMaker-Bugs/wiki/2024.13)**
 
