@@ -142,4 +142,4 @@ Once you have selected the package type, you will need to select a save location
 
 ### Steam Distribution Notes
 
-If you want to publish games on Steam then you must make a zip package. Depending on how you have configured your application depot settings on Steamworks, you then either upload the zip file or (more typically for older/existing apps) you extract the zip temporarily and then upload the loose files and folders to maintain the file structure. For more information on Steam, please see [Setting Up Steamworks](https://gamemaker.zendesk.com/hc/en-us/articles/360007091991) on our Helpodesk.
+If you want to publish games on Steam then you must make a zip package. Depending on how you have configured your application depot settings on Steamworks, you then either upload the zip file or (more typically for older/existing apps) you extract the zip temporarily and then upload the loose files and folders to maintain the file structure. For more information on Steam, please see [Steamworks: Setting Up Your Games](https://gamemaker.io/en/help/articles/steamworks-sdk-setting-up-your-games) on our Helpodesk.
