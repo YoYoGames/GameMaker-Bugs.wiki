@@ -91,7 +91,7 @@ _You are also able to just add a new comment on the existing report and then dra
 
 ## Before You Report Your New Bug
 
-#### Install The Latest GameMaker Release First Of All (Including LTS Users)
+#### Check The Latest GameMaker Release First Of All!
 
 <details>
 <summary><i>Click Here...</i></summary>
@@ -99,7 +99,7 @@ _You are also able to just add a new comment on the existing report and then dra
 
 Always make sure that you have updated and confirmed that the latest version of GameMaker still has the problem, as we can't do anything with bug reports for old releases. (Updating your GameMaker install is the first thing our support teams will ask you to do if you do send us an issue referring to an old release, and we will probably just close the bug report.)
 
-**LTS users:** Install the current Monthly/Beta and check to see if the problem has already been fixed - if it has, do not report your bug. Your LTS legitimately/deliberately may be _well_ behind the other releases and lack changes, so continue using the Monthly/Beta version instead.
+**LTS 2022 / 2024.14 users:** Install the current LTS 2026 or the current Beta and check to see if the problem has already been fixed - if it has, do not report your bug! Your GameMaker version is now _well_ behind the current release and so is not supported. You should continue using the current release and uninstall your older version.
 
 <br>
 </details>
