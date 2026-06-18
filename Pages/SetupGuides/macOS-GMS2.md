@@ -185,7 +185,7 @@ We'll now explain the process for each of these different options.
 
 For Steam support, see the [Steamworks extension](https://github.com/YoYoGames/GMEXT-Steamworks) and [its set-up guide](https://github.com/YoYoGames/GMEXT-Steamworks/wiki/guides).
 
-Once the .zip has been created, it will need to be “notarized” via Apple’s servers before you will be able to test this application or send it off to Steam. For more information on this process see [Notarising Your Apps](https://gamemaker.zendesk.com/hc/en-us/articles/360002425218) 
+Once the .zip has been created, it will need to be “notarized” via Apple’s servers before you will be able to test this application or send it off to Steam. For more information on this process see [Notarising Your Apps](https://gamemaker.io/en/help/articles/macos-notarizing-your-apps) 
 
 Once it has been notarized, you can then upload it to Steam in the usual way. For more information see: [Uploading to Steam](https://partner.steamgames.com/doc/sdk/uploading) 
 
