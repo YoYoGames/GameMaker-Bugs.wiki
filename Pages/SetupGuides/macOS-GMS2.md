@@ -26,14 +26,16 @@ The VM target doesn't require you to install anything else on your computer, but
 
 **XCode:**
 
-XCode 16 is strongly recommended, which you should get from the App Store. (If required, you can use the [Apple Developer downloads archive](https://developer.apple.com/download/all/) to get this.)
+XCode 26 is strongly recommended, which you should get from the App Store. (If required, you can use the [Apple Developer downloads archive](https://developer.apple.com/download/all/) to get this.)
 
-Therefore, you will also need macOS Sonoma 14.5 or newer in order to install XCode 16.
+Therefore, you will also need macOS Sequoia 15.6 or newer in order to install that version of XCode.
+
+For confirmation of which version(s) of Xcode your Mac is allowed to use, see [Apple's System Requirements Table](https://developer.apple.com/xcode/system-requirements/).
 
 <details>
-<summary><i>If Your Mac Cannot Install XCode 16 Click Here</i></summary>
+<summary><i>If Your Mac Cannot Install That XCode Version Click Here</i></summary>
 
-XCode 14.1 is currently the oldest version allowed by Apple to do any notarisation uploads, so you _can_ go as far back as this, but realistically you likely should install and use at least XCode 16 if at all possible, as iOS and tvOS submission rules require 16.
+XCode 14.1 is currently the oldest version allowed by Apple to do any notarisation uploads for macOS, so you _can_ go as far back as this if you only do macOS development, but realistically you likely should install and use the version of XCode mentioned above if at all possible, as iOS and tvOS submission rules require _much_ newer versions of XCode and have their requirements changed far more frequently.
 
 XCode 14.1 allows as far back as macOS Ventura.
 
