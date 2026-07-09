@@ -59,7 +59,7 @@ Following this, you can now install the packages listed with the following comma
 
 `sudo apt-get install <packagename>`
 
-where you replace <packagename> with each of the following (individually) and run the apt command repeatedly until you have installed all of the packages listed in the table higher up this page. Alternatively, run the shell script provided before the same table.
+where you replace <packagename> with each of the following (individually) and run the apt command repeatedly until you have installed all of the packages listed in the table higher up this page. Alternatively, run the shell script provided above the same table.
 
 <br>
 
