@@ -18,6 +18,9 @@ Regardless of the output that you select, you will need to add some extra build 
 > [!CAUTION]
 > You must always use the specific tools version(s) advised in this section and do not assume newer versions than we list here "will be even better", as using newer tools than GameMaker knows how to support might introduce build failures you would have easily avoided if you had followed this guide correctly.
 
+You can install the packages listed below manually, as described in the next section, or you can run the following shell script (on supported configurations only) which will automatically install the required packages: 
+[install.sh.zip](https://github.com/user-attachments/files/29847903/install.sh.zip)
+
 | Package | Any Notes |
 | ---------- | ------------------ |
 | build-essential | |
