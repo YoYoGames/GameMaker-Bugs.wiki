@@ -34,8 +34,8 @@ Android Studio "Quail 2 (2026.1.2)" - if required, you can use the [Android Stud
 
 Android's build tools should install both of these Gradle packages automatically for you the first time you do an Android build in GameMaker after setting your desired version numbers in `Game Options > Android`.
 
-Gradle version: 8.13 (it has to be typed as "8.13"!)
-Gradle Plugin version: 8.13.0 (it has to be typed as "8.13.0"!) - [release page](https://developer.android.com/build/releases/agp-8-13-0-release-notes?_gl=1*11cagwf*_up*MQ..*_ga*MTM5NDU3Nzc3MS4xNzg0NzIwNDI4*_ga_6HH9YJMN9M*czE3ODQ3MjA0MjckbzEkZzAkdDE3ODQ3MjA0MjckajYwJGwwJGg3MzEzMDEyODk.)
+* Gradle version: 8.13 (it has to be typed as "8.13"!)
+* Gradle Plugin version: 8.13.0 (it has to be typed as "8.13.0"!) - [release page](https://developer.android.com/build/releases/agp-8-13-0-release-notes?_gl=1*11cagwf*_up*MQ..*_ga*MTM5NDU3Nzc3MS4xNzg0NzIwNDI4*_ga_6HH9YJMN9M*czE3ODQ3MjA0MjckbzEkZzAkdDE3ODQ3MjA0MjckajYwJGwwJGg3MzEzMDEyODk.)
 
 For both of these you can raise their version number if your project requires you to use newer versions.
 
