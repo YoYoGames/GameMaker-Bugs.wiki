@@ -13,41 +13,46 @@ Regardless of the output that you select, you will need to add some extra build 
 ## Required Tools Versions
 
 > [!CAUTION]
-> You must always use the specific tools version(s) advised in this section and do not assume newer versions than we list here "will be even better", as using newer tools than GameMaker knows how to support might introduce build failures you would have easily avoided if you had followed this guide correctly.
+> You should use the specific tools version(s) advised in this section and do not assume newer versions than we list here "will be even better", as using newer tools than GameMaker knows how to support might introduce build failures you would have easily avoided if you had followed this guide correctly. If you are using too-old or too-new versions, please change to these ones instead.
 
 **Android Studio:**
 
-Android Studio "Koala Feature Drop 2024.1.2 (Patch 1)" (if required, you can use the [Android Studio downloads archive](https://developer.android.com/studio/archive) to get this)
+Android Studio "Quail 2 (2026.1.2)" - if required, you can use the [Android Studio downloads archive](https://developer.android.com/studio/archive) to get this.
 
 **Inside Android Studio:**
 
 | Android SDK Tab Name | Packages You Need |
 | ------------------------------- | -------------------- |
-| SDK Platforms | * API 35's one item for "Android SDK Platform 35" (you don't need all the rest of the API 35 section) |
-| SDK Tools | * "Android SDK Build-Tools 34.0.0" (Gradle 8.5 requires 34 and does not support 35) <br> * "NDK 27.0.12077973" <br> * "Android SDK Platform-Tools 35.0.2" or newer (if fresh-installing you will get 36 automatically) |
+| SDK Platforms | * API 36.0's one item for "Android SDK Platform 36" (you don't need all the rest of the API's section) - note that it needs to be 36.0, not 36.1 |
+| SDK Tools | * "Android SDK Build-Tools 37.0.0" <br> * "NDK 30.0.15729638" <br> * "Android SDK Platform-Tools 37.0.0" or newer (if fresh-installing you will always get given the latest version automatically) |
 
-**Do not install Android beta versions which have any "-rc" suffix.**
+**Do not install Android "beta" versions or any which have the "-rc" suffix.**
 
 <br>
 
-**Gradle Plugin:**
+**Gradle and Gradle Plugin:**
 
-Requires [Gradle Plugin version 8.5](https://developer.android.com/build/releases/past-releases/agp-8-5-0-release-notes?_gl=1*1nb8a9c*_up*MQ..*_ga*MTMwMDgxMTI4MS4xNzU3NDI2NDcy*_ga_6HH9YJMN9M*czE3NTc0MjY0NzIkbzEkZzAkdDE3NTc0MjY0NzIkajYwJGwwJGgxNzczNzIxNTQ.) specifically.
+Android's build tools should install both of these Gradle packages automatically for you the first time you do an Android build in GameMaker after setting your desired version numbers in `Game Options > Android`.
 
-Android's build tools should install this automatically for you the first time you do a build inside this version of GameMaker, but should you need to download it manually you can do so using the link above.
+Gradle version: 8.13 (it has to be typed as "8.13"!)
+Gradle Plugin version: 8.13.0 (it has to be typed as "8.13.0"!) - [release page](https://developer.android.com/build/releases/agp-8-13-0-release-notes?_gl=1*11cagwf*_up*MQ..*_ga*MTM5NDU3Nzc3MS4xNzg0NzIwNDI4*_ga_6HH9YJMN9M*czE3ODQ3MjA0MjckbzEkZzAkdDE3ODQ3MjA0MjckajYwJGwwJGg3MzEzMDEyODk.)
+
+For both of these you can raise their version number if your project requires you to use newer versions.
 
 <br>
 
 **Java JDK:**
 
-Android Studio installs OpenJDK for you, so please don't install newer versions of Oracle's JDK "just because". Also, Oracle changed their licence for Java several years ago, such that you may legally need to pay them for any commercial app-development usage if you install that one.
+Android Studio installs OpenJDK for you, so please don't install newer versions of Oracle's JDK "just because".
+
+Also, Oracle changed their licence for Java several years ago, such that you may legally need to pay them for any commercial app-development usage if you install that one.
 
 <br>
 <hr>
 
 ## Installing Android Studio
 
-Emulator support using AVD is entirely optional and requires quite a bit of disk space. We recommended you deselect this and save the space, as **we only offer support for issues found when running on physical devices.**
+Emulator support using AVD is entirely optional and requires quite a bit of disk space. We recommended you deselect this and save the space, as **we only offer support for issues found when running on physical devices** - however, be aware that some versions of Android Studio will grumble repeatedly and show messages that bits of your install are "missing".
 
 Choose where to install and whether you want shortcuts (GameMaker never requires you to use Android Studio for anything other than occasionally managing your SDK installation). Allow the installer to finish, and then Android Studio's configuration screen will appear.
 
@@ -55,11 +60,10 @@ Choose where to install and whether you want shortcuts (GameMaker never requires
 
 ### Setting Your SDK Installation Folder
 
-If this is a new Android setup, then the first screen will (correctly) advise you no SDK installation can be found. Click "Next" and then you will be asked which components you want to install and where.
+If this is a new Android setup, then the first screen will (correctly) advise you no SDK installation can be found. Click "Custom" and then you will be asked which components you want to install and where.
 
 > [!CAUTION]
-> For the "Android SDK Location" value, Google's path names can get very long and go beyond Window's path length limit of 256 characters, which will cause your builds to fail.
-> Always install as close to the root folder of your drive as possible AND do not use any whitespace.
+> For the "Android SDK Location" value, Google's path names can get very long and go beyond Window's path length limit of 256 characters, which will cause your builds to fail. Therefore, always install as close to the root folder of your drive as possible AND be aware you cannot use any paths containing whitespace. We always suggest naming the folder something descriptive and short.
 >
 > * **Windows IDE Users**: We recommend `C:\AndroidSDK\` (but you can install to a different drive root if you wish) <br>
 > * **Mac and Ubuntu IDE Users**: We recommend `~/AndroidSDK/`
@@ -80,7 +84,7 @@ Click the `SDK Manager` option on the front screen to begin installing your tool
 
 <img width="280" height="163" alt="image" src="https://github.com/user-attachments/assets/2d058f86-c762-4ab2-93f0-2252403739b9" />
 
-Tick both of the checkboxes for `Hide Obsolete Packages` and `Show Package Details` - it's important you do this, as you do not need to download everything for an API to make it work with GameMaker and later on in this guide we will want to pick specific tools versions, which may not be the newest versions listed.
+Tick both of the checkboxes for `Hide Obsolete Packages` and `Show Package Details` - it's important you do this, as you do not need to download everything for an API to make it work with GameMaker, and later on in this guide we will want to pick specific tools versions which may not be the newest versions listed.
 
 <br>
 
@@ -193,9 +197,11 @@ _Should you need to customise any of the other fields, always refer to what you 
 | Game Option | What You Set It To |
 | ---------- | ------------------ |
 | Build Tools | If you chose API 30 or above in the top dropdown you will see this value is left blank because Google have changed this so you specify the Compile SDK value and the Android SDK works out the correct build tools you need. If you're compiling with API 30+, then any version you type here will be ignored by Google's tools, and if you are targeting an Android API below 30 then a suitable build tools value will be set for you by GameMaker. |
-| Compile SDK | This is the version of the API that the project is compiled against. This means you can use Android API features included in that version of the API - e.g., if you try and use API 28 features in your game but only set Compile SDK to 26, then you will get a compilation error. <br><br> Note that if you set a recent version you _can_ usually still run the app on an older API device. |
 | Target SDK | This actually has nothing to do with how your app is compiled or which API(s) you can utilise - instead, it indicates that you have tested your app on (up to and including) the version you specify. This is simply to give the Android OS an idea of how it should handle your app in terms of OS features. For all practical purposes, most apps are going to want to set Target SDK to the latest released version of the API (as used by the Compile SDK setting). This will ensure your app works as well as possible on the most recent Android devices. |
 | Minimum SDK | The minimum API level that will run your project. The default value GameMaker sets will generally be fine, but if you add extensions, then they may require a higher minimum API level and so you would need to raise the value here. <br><br> (Your build would fail with a suitable error message telling you that a certain number is required.) |
+| Compile SDK | This is the version of the API that the project is compiled against. This means you can use Android API features included in that version of the API - e.g., if you try and use API 28 features in your game but only set Compile SDK to 26, then you will get a compilation error. <br><br> Note that if you set a recent version you _can_ usually still run the app on an older API device. |
+| Gradle Version | This is Google's build tools management system - just set it to the value we said higher up this page |
+| Gradle Plugin Version | And this is Google's separate plugin for downloading and managing that build tools management system - again, just set it to the value we said higher up this page |
 
 IMPORTANT! All apps for Google Play must be built with acceptable Target SDK and Minimum SDK values](https://developer.android.com/google/play/requirements/target-sdk)
 
