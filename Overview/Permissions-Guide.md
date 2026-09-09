@@ -237,7 +237,7 @@ If you have any issues please set your Steam client to be online, as in general 
 <summary><i>Use A Proxy Server? Click Here</i></summary>
 <br>
 
-Please see our Helpdesk FAQ for [using proxy servers with GameMaker](https://gamemaker.zendesk.com/hc/en-us/articles/115000334971), as your proxy settings may need to be configured before you will be able to authenticate successfully.
+Please see our Helpdesk FAQ for [using proxy servers with GameMaker](https://gamemaker.io/en/help/articles/how-to-set-up-proxy-support), as your proxy settings may need to be configured before you will be able to authenticate successfully.
 
 <br>
 </details>
