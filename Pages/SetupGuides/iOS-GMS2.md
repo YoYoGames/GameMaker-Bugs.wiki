@@ -152,4 +152,4 @@ Be aware that running the debugger may require some extra permissions from the O
 
 Once you have finished testing and are happy with the project, then you'll want to look at creating a final executable package and publishing it to a store. This process is explained in the following Helpdesk article:
 
-[Compiling Your iOS App](https://gamemaker.zendesk.com/hc/en-us/articles/115002108508)
+[Compiling Your iOS App](https://gamemaker.io/en/help/articles/ios-compiling-your-app)
