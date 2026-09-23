@@ -23,7 +23,7 @@ Note that whilst we don't offer any support for these old Windows versions, if y
 > [!TIP]
 > Please don't use macOS/iOS/tvOS/Xcode "developer and "beta" builds - Apple's beta builds are often subject to large changes and an issue in one version may not be present in the next update. Be aware we will only fix issues present in their general release builds
 
-* macOS Ventura or newer is required by GameMaker; however, for submitting your games to Apple's App Store you will need to be using Sonoma 14.5 or newer, so we obviously recommend that you use a recent release of macOS
+* macOS Ventura or newer is required by GameMaker; however, for submitting your games to Apple's App Store you will need to be using Sequoia 15.6 or newer, so we obviously recommend that you use a recent release of macOS
 * Recommend you leave case-sensitivity off when setting up your macOS machine (which is the default when installing macOS) - GameMaker itself is fine with this setting being on, but we cannot guarantee what external tools/extensions, etc., will require, so it's safest to stay with it off
 * Xcode is required to be installed separately before you can build any "Apple platform" packages, and Xcode has its own minimum OS version Apple will allow you to install it on - see [the macOS Setup Guide](https://github.com/YoYoGames/GameMaker-Bugs/wiki/MacOS-GMS2) for specifics
 * An [Apple Developer account](https://developer.apple.com/) is required before you can use Xcode - and [this developer account will need to have a paid subscription if you want to release your game or run your game on anyone else's devices](https://developer.apple.com/support/compare-memberships/), as only dev-testing on your own machine is free these days
