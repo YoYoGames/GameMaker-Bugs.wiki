@@ -75,6 +75,9 @@ When targeting a simulated device, you likely want to launch the simulator first
 <br>
 </details>
 
+>[!Note]
+In **Xcode 27** Simulators and Physical Devices are now accessed from `Xcode > Open Developer Tool > Device Hub`.
+
 <br>
 <hr>
 
