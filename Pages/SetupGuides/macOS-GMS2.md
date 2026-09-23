@@ -73,16 +73,24 @@ Sign-in if requested and then scroll down the page, past the marketing preferenc
 
 Once you have downloaded and installed the correct version of XCode, you need to link it with your Apple Developer account so that it can use the required certificates to build your projects. For that you need to follow these steps:
 
+1. Go to XCode > Settings > Apple Accounts.
+2. At the top of the window, select 'Sign in to your Apple Account'.
+3. Click on 'Sign in...' .
+4. In the dialog that appears, enter your Apple Developer ID and password and then click Sign In.
+
+Your different certificates will now be retrieved. Once that finishes, select the Apple ID you just added and then on the right of the window click the Team Name and then the button `Show Details`. This should show all the different signing identity certificates options that you have just downloaded onto your Mac.
+
+<details>
+
+<summary><i>For instructions in Xcode 15 or ealier click here</i></summary>
+
 1. Go to XCode > Preferences.
 2. At the top of the window, click the Accounts button.
 3. In the lower-left corner, click the Add button (+) .
 4. Choose Add Apple ID from the pop-up menu.
 5. In the dialog that appears, enter your Apple Developer ID and password and then click Sign In.
 
-Your different certificates will now be retrieved. Once that finishes, select the Apple ID you just added and then on the right of the window click the Team Name and then the button `Show Details`. This should show all the different signing identity certificates options that you have just downloaded onto your Mac.
-
->[!Note]
-In **XCode 26** the account Settings can be now found in XCode > Settings > Apple Accounts. From there you should be able to add your Apple Developer account.
+</details>
 
 <br>
 <hr>
