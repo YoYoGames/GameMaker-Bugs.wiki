@@ -235,6 +235,11 @@ When you build using YYC, XCode will automatically codesign your app and assign 
 
 <img src="https://github.com/user-attachments/assets/69ff78db-4af5-4c49-b57d-64d18b26cf4f" />
 
+Xcode 26 or later:
+
+<img src="https://github.com/user-attachments/assets/0d538c74-94e4-4ba1-8761-976c87b0efe1" />
+
+
 *NOTE:* You are still able to manage certificates on your Apple Dev panel (which may be preferable if you're part of a team and don't want to keep revoking each other's certs), but for most things it's safe to just let XCode manage signing.
 
 You now need to build it and archive it in XCode. This is done by going to the XCode menu and selecting Product > Archive.
