@@ -84,6 +84,7 @@ Your different certificates will now be retrieved. Once that finishes, select th
 
 <summary><i>For instructions in Xcode 15 or ealier click here</i></summary>
 
+
 1. Go to XCode > Preferences.
 2. At the top of the window, click the Accounts button.
 3. In the lower-left corner, click the Add button (+) .
