@@ -149,7 +149,7 @@ Be aware that running the debugger may require some extra permissions from the O
 
 Before continuing development of your game, we recommend that you take a look at the following companion Helpdesk article, which outlines some of the features and challenges that developing for tvOS represents:
 
-[tvOS: Features and Considerations](https://gamemaker.zendesk.com/hc/en-us/articles/360026731092)
+[tvOS: Features and Considerations](https://gamemaker.io/en/help/articles/tvos-features-and-considerations)
 
 <br>
 <hr>
@@ -158,4 +158,4 @@ Before continuing development of your game, we recommend that you take a look at
 
 Once you have finished testing and are happy with the project, then you'll want to look at creating a final executable package and publishing it to a store. This process is explained in the following Helpdesk article:
 
-[Compiling Your tvOS App](https://gamemaker.zendesk.com/hc/en-us/articles/360025351532)
+[Compiling Your tvOS App](https://gamemaker.io/en/help/articles/tvos-compiling-your-app)
