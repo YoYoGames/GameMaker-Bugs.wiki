@@ -237,7 +237,8 @@ When you build using YYC, XCode will automatically codesign your app and assign 
 
 Xcode 26 or later:
 
-<img src="https://github.com/user-attachments/assets/0d538c74-94e4-4ba1-8761-976c87b0efe1" />
+<img src="https://github.com/user-attachments/assets/b15fca6c-9f0f-4635-81f9-15f821ab7ea9" />
+
 
 
 *NOTE:* You are still able to manage certificates on your Apple Dev panel (which may be preferable if you're part of a team and don't want to keep revoking each other's certs), but for most things it's safe to just let XCode manage signing.
