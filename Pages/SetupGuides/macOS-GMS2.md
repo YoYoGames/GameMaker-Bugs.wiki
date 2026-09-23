@@ -26,7 +26,7 @@ The VM target doesn't require you to install anything else on your computer, but
 
 **XCode:**
 
-XCode 26 is strongly recommended, which you should get from the App Store. (If required, you can use the [Apple Developer downloads archive](https://developer.apple.com/download/all/) to get this.)
+XCode 26 or later is strongly recommended, which you should get from the App Store. (If required, you can use the [Apple Developer downloads archive](https://developer.apple.com/download/all/) to get this.)
 
 Therefore, you will also need macOS Sequoia 15.6 or newer in order to install that version of XCode.
 
